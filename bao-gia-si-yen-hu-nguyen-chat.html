@@ -35,6 +35,34 @@
 .bg-vi h3{font-size:24px}
 .bg-vi .tp{font-size:14px;color:var(--ink-soft);margin-top:6px}
 .bg-vi .tcb{font-size:12px;color:var(--ink-faint);margin-top:8px}
+.bg-vi article{cursor:pointer;transition:transform .2s,box-shadow .2s}
+.bg-vi article:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(12,52,39,.55)}
+.bg-xem{display:inline-block;margin-top:12px;font-size:14px;font-weight:600;color:var(--gold)}
+/* khung chi tiet tung vi */
+.bg-ct{position:fixed;inset:0;z-index:2147483000;background:rgba(5,12,9,.72);display:none;align-items:flex-end;justify-content:center}
+.bg-ct.mo{display:flex}
+@media(min-width:760px){.bg-ct{align-items:center;padding:24px}}
+.bg-ct .hop{background:var(--surface);width:100%;max-width:980px;max-height:92vh;overflow:auto;border-radius:20px 20px 0 0;display:grid;position:relative}
+@media(min-width:760px){.bg-ct .hop{grid-template-columns:1fr 1.1fr;border-radius:20px}}
+.bg-ct .dong-x{position:sticky;top:10px;margin:10px 10px -48px auto;grid-column:1/-1;justify-self:end;z-index:2;width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:24px;cursor:pointer}
+.bg-ct .anh{padding:14px}
+.bg-ct .anh .lon{width:100%;aspect-ratio:1;object-fit:contain;background:#f3ece0;border-radius:14px}
+.bg-ct .anh .nho{display:flex;gap:8px;margin-top:10px;overflow-x:auto}
+.bg-ct .anh .nho button{flex:none;width:64px;height:64px;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;cursor:pointer;opacity:.65;background:none}
+.bg-ct .anh .nho button.dang{border-color:var(--gold);opacity:1}
+.bg-ct .anh .nho img{width:100%;height:100%;object-fit:cover}
+.bg-ct .tt{padding:16px 20px 22px}
+.bg-ct .tt h3{font-size:30px;padding-right:40px}
+.bg-ct .tt .spec{font-size:14px;color:var(--ink-faint);margin-top:2px}
+.bg-ct .tt .gia-si{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;background:var(--gold-pale);border-radius:12px;padding:10px 14px;margin-top:12px}
+.bg-ct .tt .gia-si b{font-size:22px;color:var(--gold)}
+.bg-ct .tt .gia-si span{font-size:13px;color:var(--ink-soft)}
+.bg-ct .tt h4{font-size:15px;margin-top:16px;color:var(--ink)}
+.bg-ct .tt p,.bg-ct .tt li{font-size:15px;color:var(--ink-soft)}
+.bg-ct .tt ul{padding-left:18px;margin-top:4px}
+.bg-ct .tt li{margin:4px 0}
+.bg-ct .tt .canh{font-size:12px;color:var(--ink-faint);margin-top:14px;border-top:1px dashed var(--line);padding-top:10px}
+.bg-ct .tt .btn-row{margin-top:16px}
 .bg-bang{width:100%;border-collapse:separate;border-spacing:0;margin-top:24px;background:var(--surface);border:1.5px solid var(--gold);border-radius:18px;overflow:hidden}
 .bg-bang th{background:var(--forest);color:var(--forest-ink);font-weight:600;font-size:14px;padding:12px 10px;text-align:left}
 .bg-bang td{padding:14px 10px;border-top:1px solid var(--line);font-size:15px;vertical-align:middle}
@@ -115,7 +143,7 @@
     <p class="lead">Mỗi hũ 70ml chứa 1,5g tổ yến (tương đương 15g yến tươi). Không chất bảo quản, không phẩm màu, không đường hóa học.</p>
   </div>
   <div class="bg-vi">
-    <article>
+    <article data-vi="duong-phen" tabindex="0" role="button" aria-label="Xem chi tiết Đường Phèn">
       <img src="nc-duong-phen-v2.jpg" alt="Tổ Yến Chưng Đường Phèn Nguyên Chất 100% Lanest, hũ 70ml" loading="lazy">
       <div class="than">
         <span class="tag">Vị nguyên bản</span>
@@ -123,9 +151,10 @@
         <p class="tp"><b>Thành phần:</b> nước tinh khiết, 1,5g tổ yến (15g yến tươi), đường phèn (8%).</p>
         <p class="tp">Ngọt thanh, vị yến rõ. Hợp người lần đầu dùng yến.</p>
         <p class="tcb">Số TCB 01/CÔNG TY TNHH YẾN SÀO LANEST/2025</p>
+        <span class="bg-xem">Xem ảnh &amp; chi tiết ›</span>
       </div>
     </article>
-    <article>
+    <article data-vi="dong-trung" tabindex="0" role="button" aria-label="Xem chi tiết Đông Trùng Hạ Thảo">
       <img src="nc-dong-trung-v2.jpg" alt="Tổ Yến Chưng Đông Trùng Hạ Thảo Nguyên Chất 100% Lanest, hũ 70ml" loading="lazy">
       <div class="than">
         <span class="tag">Đậm vị</span>
@@ -133,9 +162,10 @@
         <p class="tp"><b>Thành phần:</b> nước tinh khiết, 1,5g tổ yến (15g yến tươi), đông trùng hạ thảo (8%), đường phèn.</p>
         <p class="tp">Ngọt dịu, hương đông trùng hạ thảo thơm nhẹ.</p>
         <p class="tcb">Số TCB 02/CÔNG TY TNHH YẾN SÀO LANEST/2025</p>
+        <span class="bg-xem">Xem ảnh &amp; chi tiết ›</span>
       </div>
     </article>
-    <article>
+    <article data-vi="gung" tabindex="0" role="button" aria-label="Xem chi tiết Gừng">
       <img src="nc-gung-v2.jpg" alt="Tổ Yến Chưng Gừng Nguyên Chất 100% Lanest, hũ 70ml" loading="lazy">
       <div class="than">
         <span class="tag">Vị mới</span>
@@ -143,6 +173,7 @@
         <p class="tp"><b>Thành phần:</b> nước tinh khiết, 1,5g tổ yến (15g yến tươi), gừng (8%), đường phèn.</p>
         <p class="tp">Ngọt dịu, ấm nhẹ vị gừng, hợp mùa lạnh và dịp Tết.</p>
         <p class="tcb">Số TCB 02/CÔNG TY TNHH YẾN SÀO LANEST/2026</p>
+        <span class="bg-xem">Xem ảnh &amp; chi tiết ›</span>
       </div>
     </article>
   </div>
@@ -279,7 +310,81 @@
   <a class="btn btn-gold" href="#dang-ky">Đặt hàng</a>
 </nav>
 
+<div class="bg-ct" role="dialog" aria-modal="true" aria-label="Chi tiết sản phẩm">
+  <div class="hop">
+    <button class="dong-x" type="button" aria-label="Đóng">×</button>
+    <div class="anh"><img class="lon" alt=""><div class="nho"></div></div>
+    <div class="tt"></div>
+  </div>
+</div>
+
 <script>
+// Chi tiet tung vi: noi dung chep tu trang chu website (index.html, khoi sp-nc-*), anh lay tu kho anh website.
+(function () {
+  var CHUNG_HDSD = ['Lắc nhẹ trước khi uống, ngon hơn khi uống lạnh.', 'Bảo quản ở nhiệt độ thường, nơi khô ráo, thoáng mát.', 'Xem ngày sản xuất và hạn sử dụng trên bao bì. Không dùng khi thấy sản phẩm có dấu hiệu lạ.'];
+  var VI = {
+    'duong-phen': {
+      ten: 'Tổ Yến Chưng Đường Phèn Nguyên Chất 100%',
+      anh: ['nc-duong-phen-v2.jpg', 'yen-chung-duong-phen-hu-nguyen-chat.jpg', 'muc-nguyen-chat.jpg'],
+      lead: 'Vị nguyên bản nhất trong dòng yến hũ nguyên chất của Yến Sào Lanest. Mỗi hũ 70ml chứa 1,5g tổ yến (tương đương 15g yến tươi), chỉ chưng cùng nước tinh khiết và đường phèn. Không thêm hương liệu, không phẩm màu: sợi yến mềm, nước yến trong, ngọt thanh dễ uống.',
+      tp: 'Nước tinh khiết, 1,5g tổ yến (15g yến tươi), đường phèn (8%).',
+      noiBat: ['100% tổ yến thật: 1,5g tổ yến mỗi hũ, tương đương 15g yến tươi.', 'Chỉ 3 thành phần: nước tinh khiết, tổ yến, đường phèn.', 'Không chất bảo quản, không phẩm màu, không đường hóa học.', 'Vị ngọt thanh vừa phải, phù hợp với nhiều lứa tuổi trong gia đình.'],
+      vi: 'Đường phèn cho vị ngọt dịu, không gắt, nên vị yến tự nhiên vẫn rõ ràng. Phù hợp cho người lần đầu dùng yến, hoặc người thích hương vị truyền thống của món yến chưng đường phèn nấu ở nhà.',
+      tcb: 'Số TCB 01/CÔNG TY TNHH YẾN SÀO LANEST/2025'
+    },
+    'dong-trung': {
+      ten: 'Tổ Yến Chưng Đông Trùng Hạ Thảo Nguyên Chất 100%',
+      anh: ['nc-dong-trung-v2.jpg', 'yen-hu-nguyen-chat-3-vi-dong-trung-xep-thap.jpg', 'doc-nhan-yen-hu-nguyen-chat-dong-trung.jpg', 'yen-hu-nguyen-chat-va-7g-dong-trung.jpg'],
+      lead: 'Sự kết hợp giữa tổ yến và đông trùng hạ thảo, hai nguyên liệu quen thuộc trong những món bồi bổ của người Việt. Mỗi hũ 70ml chứa 1,5g tổ yến (tương đương 15g yến tươi), chưng cùng nước tinh khiết, đông trùng hạ thảo và đường phèn.',
+      tp: 'Nước tinh khiết, 1,5g tổ yến (15g yến tươi), đông trùng hạ thảo (8%), đường phèn.',
+      noiBat: ['100% tổ yến thật: 1,5g tổ yến mỗi hũ, tương đương 15g yến tươi.', 'Thành phần đơn giản, rõ ràng: nước tinh khiết, tổ yến, đông trùng hạ thảo, đường phèn.', 'Không chất bảo quản, không phẩm màu, không đường hóa học.', 'Hũ 70ml chưng sẵn, mở nắp là dùng, tiện mang theo khi đi làm, đi học, đi xa.'],
+      vi: 'Ngụm đầu tiên là vị ngọt dịu của đường phèn, tiếp theo là sợi yến mềm và hương đông trùng hạ thảo thơm nhẹ. Lắc nhẹ hũ trước khi mở để sợi yến và đông trùng hòa đều. Uống lạnh sẽ ngon hơn.',
+      tcb: 'Số TCB 02/CÔNG TY TNHH YẾN SÀO LANEST/2025'
+    },
+    'gung': {
+      ten: 'Tổ Yến Chưng Gừng Nguyên Chất 100%',
+      anh: ['nc-gung-v2.jpg', 'yen-hu-nguyen-chat-3-vi-gung-ba-hu.jpg', 'uong-yen-hu-moi-ngay-hu-nguyen-chat.jpg'],
+      lead: 'Vị mới nhất trong dòng yến hũ nguyên chất của Yến Sào Lanest. Mỗi hũ 70ml chứa 1,5g tổ yến (tương đương 15g yến tươi), chưng cùng nước tinh khiết, gừng và đường phèn. Vị ngọt thanh, chút cay ấm của gừng và sợi yến mềm, hợp với những ngày trời se lạnh.',
+      tp: 'Nước tinh khiết, 1,5g tổ yến (15g yến tươi), gừng (8%), đường phèn.',
+      noiBat: ['100% tổ yến thật: 1,5g tổ yến mỗi hũ, tương đương 15g yến tươi.', 'Thành phần đơn giản: nước tinh khiết, tổ yến, gừng, đường phèn.', 'Không chất bảo quản, không phẩm màu, không đường hóa học.', 'Vị gừng ấm nồng vừa phải, không át vị yến.'],
+      vi: 'Vị ngọt dịu trước, sau đó là hơi ấm nhẹ của gừng lan tỏa. Lắc nhẹ hũ trước khi mở để gừng và sợi yến hòa đều. Uống lạnh cho mát hoặc để ở nhiệt độ phòng nếu thích cảm giác ấm.',
+      tcb: 'Số TCB 02/CÔNG TY TNHH YẾN SÀO LANEST/2026'
+    }
+  };
+  var ct = document.querySelector('.bg-ct'), lon = ct.querySelector('.lon'), nho = ct.querySelector('.nho'), tt = ct.querySelector('.tt');
+  function li(a) { return '<ul>' + a.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>'; }
+  function mo(ma) {
+    var v = VI[ma];
+    lon.src = v.anh[0]; lon.alt = v.ten;
+    nho.innerHTML = '';
+    v.anh.forEach(function (a, i) {
+      var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Ảnh ' + (i + 1));
+      b.innerHTML = '<img src="' + a + '" alt="">'; if (!i) b.className = 'dang';
+      b.addEventListener('click', function () { lon.src = a; nho.querySelectorAll('button').forEach(function (x) { x.className = x === b ? 'dang' : ''; }); });
+      nho.appendChild(b);
+    });
+    tt.innerHTML = '<h3>' + v.ten + '</h3><p class="spec">Hũ 70ml · 1,5g tổ yến ≈ 15g yến tươi</p>' +
+      '<div class="gia-si"><b>Sỉ từ 45.000đ/hũ</b><span>Lẻ 65.000đ · giá theo số lượng, chưa VAT</span></div>' +
+      '<p style="margin-top:12px">' + v.lead + '</p>' +
+      '<h4>Thành phần ghi trên nhãn</h4><p>' + v.tp + '</p>' +
+      '<h4>Điểm nổi bật</h4>' + li(v.noiBat) +
+      '<h4>Hương vị</h4><p>' + v.vi + '</p>' +
+      '<h4>Hướng dẫn sử dụng và bảo quản</h4>' + li(CHUNG_HDSD) +
+      '<p class="canh">' + v.tcb + ' · sản xuất tại cơ sở đạt ISO 22000:2018. Thực phẩm dùng hằng ngày, không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.</p>' +
+      '<div class="btn-row"><a class="btn btn-gold" href="#bang-gia" data-dong>Xem bảng giá sỉ</a><a class="btn btn-line" href="#dang-ky" data-dong>Đặt hàng</a></div>';
+    ct.classList.add('mo'); document.body.style.overflow = 'hidden';
+    ct.querySelector('.hop').scrollTop = 0;
+  }
+  function dong() { ct.classList.remove('mo'); document.body.style.overflow = ''; }
+  document.querySelectorAll('[data-vi]').forEach(function (a) {
+    a.addEventListener('click', function () { mo(a.getAttribute('data-vi')); });
+    a.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mo(a.getAttribute('data-vi')); } });
+  });
+  ct.querySelector('.dong-x').addEventListener('click', dong);
+  ct.addEventListener('click', function (e) { if (e.target === ct || e.target.hasAttribute('data-dong')) dong(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && ct.classList.contains('mo')) dong(); });
+})();
+
 // Tinh nhanh theo bang gia: [so hu toi thieu, don gia, phi ship (null = khoang 45-90k)]
 (function () {
   // Phi ship chi Le chot 03/12: 1 thung 100k, 3 thung 300k, 5 thung 500k (= 100k moi thung); 50-<100 hu 50-100k.
