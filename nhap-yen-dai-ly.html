@@ -35,6 +35,16 @@
 .bg-luu b{color:var(--ink)}
 .bg-luu ol{padding-left:20px;margin-top:6px}
 .bg-luu li{margin:3px 0}
+/* luoi 14 vi yen hu 7g (anh + mo ta chep tu index.html, muc san pham) */
+.vi7{display:grid;gap:14px;grid-template-columns:repeat(2,1fr);margin-top:22px}
+@media(min-width:700px){.vi7{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:1000px){.vi7{grid-template-columns:repeat(5,1fr)}}
+.vi7 article{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.vi7 img{width:100%;aspect-ratio:1;object-fit:cover;background:#f3ece0}
+.vi7 .than{padding:10px 12px 14px}
+.vi7 .tag{font-size:11px}
+.vi7 h3{font-size:18px;line-height:1.2;margin-top:6px}
+.vi7 p{font-size:13px;color:var(--ink-soft);margin-top:4px;line-height:1.45}
 </style>
 </head>
 <body data-trang="nhap-yen-dai-ly">
@@ -147,6 +157,24 @@
     <img class="card-img" src="yen-hu-14-vi-thap-hu.jpg" alt="Tháp 14 hũ yến chưng Lanest 7g yến tươi đủ các vị" style="object-fit:contain;background:linear-gradient(90deg,#DCC6A9,#E8D3B4 50%,#DCC6A9)" loading="lazy">
     <div class="card-body"><span class="tag">Dòng chủ lực</span><h3>Yến hũ 7g yến tươi</h3><p class="note" style="font-size:15px">14 vị, hũ thủy tinh 70ml, đồng giá mọi vị. Giá bán lẻ niêm yết 40.000đ/hũ. Thùng 105 hũ, nhập càng nhiều thùng giá càng tốt.</p></div>
   </article>
+</div>
+<div class="wrap">
+  <div class="vi7">
+    <article><img src="vi-duong-phen.jpg" alt="Yến Chưng Đường Phèn Lanest" loading="lazy"><div class="than"><span class="tag">Vị truyền thống</span><h3>Đường Phèn</h3><p>Yến tươi 7g chưng cùng đường phèn tự nhiên — vị nguyên bản, dễ dùng mỗi ngày.</p></div></article>
+    <article><img src="vi-dong-trung.jpg" alt="Yến Chưng Đông Trùng Hạ Thảo Lanest" loading="lazy"><div class="than"><span class="tag">Bán chạy</span><h3>Đông Trùng Hạ Thảo</h3><p>Yến tươi 7g kết hợp đông trùng hạ thảo 1.9g và đường phèn.</p></div></article>
+    <article><img src="vi-nhan-sam.jpg" alt="Yến Chưng Nhân Sâm Lanest" loading="lazy"><div class="than"><span class="tag">Bán chạy</span><h3>Nhân Sâm</h3><p>Yến tươi 7g cùng nhân sâm 0.6g, hương vị ấm và sâu.</p></div></article>
+    <article><img src="vi-hat-sen.jpg" alt="Yến Chưng Hạt Sen Lanest" loading="lazy"><div class="than"><span class="tag">Bán chạy</span><h3>Hạt Sen</h3><p>Yến tươi 7g kết hợp hạt sen thanh mát, thích hợp dùng vào buổi tối.</p></div></article>
+    <article><img src="vi-tu-vi.jpg" alt="Yến Chưng Tứ Vị Lanest" loading="lazy"><div class="than"><span class="tag">7g yến tươi</span><h3>Tứ Vị</h3><p>Yến tươi 7g cùng táo đỏ, hạt sen, long nhãn và kỷ tử — bốn nguyên liệu bồi bổ cổ truyền.</p></div></article>
+    <article><img src="vi-tao-do.jpg" alt="Yến Chưng Táo Đỏ Lanest" loading="lazy"><div class="than"><span class="tag">7g yến tươi</span><h3>Táo Đỏ</h3><p>Yến tươi 7g cùng táo đỏ 2.7g, vị ngọt dịu tự nhiên, thơm nhẹ.</p></div></article>
+    <article><img src="vi-long-nhan.jpg" alt="Yến Chưng Long Nhãn Lanest" loading="lazy"><div class="than"><span class="tag">7g yến tươi</span><h3>Long Nhãn</h3><p>Yến tươi 7g cùng long nhãn 2.9g, hương vị đậm đà truyền thống.</p></div></article>
+    <article><img src="vi-saffron.jpg" alt="Yến Chưng Saffron Lanest" loading="lazy"><div class="than"><span class="tag">Cao cấp</span><h3>Saffron</h3><p>Yến tươi 7g cùng Saffron 2mg và collagen thủy phân — dòng dưỡng nhan.</p></div></article>
+    <article><img src="vi-hat-chia.jpg" alt="Yến Chưng Hạt Chia Lanest" loading="lazy"><div class="than"><span class="tag">7g yến tươi</span><h3>Hạt Chia</h3><p>Yến tươi 7g cùng hạt chia 0.12g, không chất bảo quản, không màu nhân tạo.</p></div></article>
+    <article><img src="vi-dong-trung-kieng.jpg" alt="Yến Chưng Đông Trùng Hạ Thảo Đường Ăn Kiêng Lanest" loading="lazy"><div class="than"><span class="tag">Ăn kiêng</span><h3>Đông Trùng Ăn Kiêng</h3><p>Yến tươi 7g, đông trùng hạ thảo 1.9g và đường Isomalt 2.4g dành cho người ăn kiêng.</p></div></article>
+    <article><img src="vi-duong-an-kieng.jpg" alt="Yến Chưng Đường Ăn Kiêng Lanest" loading="lazy"><div class="than"><span class="tag">Ăn kiêng</span><h3>Đường Ăn Kiêng</h3><p>Yến tươi 7g cùng đường Isomalt 2.4g — phù hợp người kiêng đường.</p></div></article>
+    <article><img src="vi-tre-em.jpg" alt="Yến Chưng Dành Cho Trẻ Em Lanest" loading="lazy"><div class="than"><span class="tag">Cho bé</span><h3>Cho Trẻ Em</h3><p>Công thức riêng cho bé — đường tổng thấp nhất trong các vị dùng đường phèn.</p></div></article>
+    <article><img src="vi-tre-em-dau.jpg" alt="Yến Chưng Dành Cho Trẻ Em Vị Dâu Lanest" loading="lazy"><div class="than"><span class="tag">Cho bé</span><h3>Trẻ Em Vị Dâu</h3><p>Yến tươi 7g với hương dâu dịu nhẹ, giúp bé dễ uống hơn.</p></div></article>
+    <article><img src="vi-gung.jpg" alt="Yến Chưng Gừng Lanest" loading="lazy"><div class="than"><span class="tag">Vị mới</span><h3>Gừng</h3><p>Yến tươi 7g chưng cùng gừng 0.5g — vị ấm nhẹ, hợp ngày se lạnh.</p></div></article>
+  </div>
   <div class="btn-row" style="justify-content:center"><a class="btn btn-gold" href="#bang-gia">Xem bảng giá sỉ</a></div>
 </div></section>
 
