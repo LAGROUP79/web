@@ -248,7 +248,9 @@
   if (!bat || !document.body) return;
   window.__lanestNoel = 1;
   document.documentElement.classList.add('noel');
-  if (document.querySelector('.noel-dai')) return;     /* trang chu: da trang tri san */
+  var daCoDai = !!document.querySelector('.noel-dai');  /* trang chu da co dai chuc + tuyet san */
+  themCayThong();                                       /* cay thong, tuan loc, ong gia Noel: moi trang deu co */
+  if (daCoDai) return;
 
   var BONG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/><path d="M12 6.5l-2 1.8M12 6.5l2 1.8M12 17.5l-2-1.8M12 17.5l2-1.8M6.5 12l1.8-2M6.5 12l1.8 2M17.5 12l-1.8-2M17.5 12l-1.8 2"/></svg>';
   var k = document.createElement('style');
@@ -302,4 +304,117 @@
   }
   khung.innerHTML = html;
   document.body.appendChild(khung);
+
+  /* ----- Cay thong + tuan loc o goc trai, ong gia Noel keo xe bay ngang ----- */
+  function themCayThong() {
+    if (document.getElementById('noel-goc')) return;
+
+    var k2 = document.createElement('style');
+    k2.textContent =
+      /* goc trai duoi: cay thong + tuan loc */
+      '#noel-goc{position:fixed;left:8px;bottom:-10px;z-index:49;pointer-events:none;opacity:.95;' +
+        'width:150px;line-height:0;filter:drop-shadow(0 5px 12px rgba(10,60,40,.26))}' +
+      '#noel-goc svg{width:100%;height:auto;display:block}' +
+      '#noel-sao{transform-origin:60px 18px}' +
+      '.noel-bi{transform-box:fill-box;transform-origin:center}' +
+      '#noel-xe{position:fixed;left:0;top:16vh;z-index:49;pointer-events:none;width:236px;line-height:0;' +
+        'will-change:transform}' +
+      '#noel-xe svg{width:100%;height:auto;display:block}' +
+      '#noel-xe .nhun{display:block}' +
+      '@media (prefers-reduced-motion: no-preference){' +
+        '#noel-sao{animation:sao-lap 2.6s ease-in-out infinite}' +
+        '.noel-bi{animation:bi-lac 3.4s ease-in-out infinite}' +
+        '.noel-bi:nth-of-type(2n){animation-delay:-1.1s}' +
+        '.noel-bi:nth-of-type(3n){animation-delay:-2.2s}' +
+        '#noel-xe{animation:xe-bay 44s linear infinite}' +
+        '#noel-xe .nhun{animation:xe-nhun 2.6s ease-in-out infinite}}' +
+      '@media (prefers-reduced-motion: reduce){#noel-xe{display:none}}' +
+      '@keyframes sao-lap{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.88)}}' +
+      '@keyframes bi-lac{0%,100%{transform:translateY(0)}50%{transform:translateY(1.6px)}}' +
+      '@keyframes xe-bay{0%,58%{transform:translate3d(-32vw,0,0)}100%{transform:translate3d(128vw,0,0)}}' +
+      '@keyframes xe-nhun{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}' +
+      '@media (max-width:980px){#noel-goc{width:118px;left:4px}#noel-xe{width:176px;top:13vh}}' +
+      '@media (max-width:620px){#noel-goc{width:88px;opacity:.9}#noel-xe{width:138px}}';
+    document.head.appendChild(k2);
+
+    /* cay thong + tuan loc */
+    var goc = document.createElement('div');
+    goc.id = 'noel-goc';
+    goc.setAttribute('aria-hidden', 'true');
+    goc.innerHTML =
+      '<svg viewBox="0 0 216 150" xmlns="http://www.w3.org/2000/svg">' +
+        /* cay thong */
+        '<rect x="52" y="128" width="16" height="16" rx="2" fill="#6b4a2a"/>' +
+        '<path d="M60 14 L84 56 H36 Z" fill="#0f7a46"/>' +
+        '<path d="M60 40 L92 92 H28 Z" fill="#0c6b3d"/>' +
+        '<path d="M60 70 L100 131 H20 Z" fill="#0a5c34"/>' +
+        '<path d="M60 14 L72 35 H48 Z" fill="#149153" opacity=".55"/>' +
+        '<circle class="noel-bi" cx="50" cy="60" r="3.6" fill="#e03b2c"/>' +
+        '<circle class="noel-bi" cx="72" cy="78" r="3.6" fill="#ffcf4a"/>' +
+        '<circle class="noel-bi" cx="44" cy="92" r="3.6" fill="#ffcf4a"/>' +
+        '<circle class="noel-bi" cx="78" cy="108" r="3.6" fill="#e03b2c"/>' +
+        '<circle class="noel-bi" cx="58" cy="118" r="3.6" fill="#f4f1e6"/>' +
+        '<g id="noel-sao"><path d="M60 6 L64 15 L74 16 L66.5 22 L69 32 L60 26.5 L51 32 L53.5 22 L46 16 L56 15 Z" fill="#ffd24a"/></g>' +
+        /* tuan loc dung canh cay */
+        '<g>' +
+          '<path d="M150 96 q4-10 14-10 h16 q10 0 13 10 l2 16 q1 8-7 8 h-33 q-8 0-7-8 Z" fill="#9c6b3f"/>' +
+          '<rect x="154" y="118" width="6" height="22" rx="3" fill="#7d5531"/>' +
+          '<rect x="168" y="118" width="6" height="22" rx="3" fill="#7d5531"/>' +
+          '<rect x="182" y="118" width="6" height="22" rx="3" fill="#7d5531"/>' +
+          '<path d="M186 94 q10-4 14 4 q3 7-4 10 l-10 4 Z" fill="#9c6b3f"/>' +
+          '<circle cx="193" cy="82" r="13" fill="#a8753f"/>' +
+          '<ellipse cx="200" cy="90" rx="7" ry="5.5" fill="#c99a63"/>' +
+          '<circle cx="203" cy="90" r="3.4" fill="#e03b2c"/>' +
+          '<circle cx="190" cy="78" r="2" fill="#3a2414"/>' +
+          '<circle cx="199" cy="78" r="2" fill="#3a2414"/>' +
+          '<path d="M186 71 l-5-9 M181 62 l-7 1 M181 62 l-1-8 M199 71 l5-9 M204 62 l7 1 M204 62 l1-8" ' +
+            'stroke="#6b4524" stroke-width="3" stroke-linecap="round" fill="none"/>' +
+          '<path d="M176 92 h10" stroke="#7d5531" stroke-width="3" stroke-linecap="round"/>' +
+        '</g>' +
+      '</svg>';
+    document.body.appendChild(goc);
+
+    /* ong gia Noel ngoi xe tuan loc keo */
+    var xe = document.createElement('div');
+    xe.id = 'noel-xe';
+    xe.setAttribute('aria-hidden', 'true');
+    xe.innerHTML =
+      '<span class="nhun"><svg viewBox="0 0 236 96" xmlns="http://www.w3.org/2000/svg">' +
+        /* tuan loc keo xe */
+        '<g>' +
+          '<path d="M168 50 q4-9 13-9 h14 q9 0 12 9 l2 13 q1 7-6 7 h-31 q-7 0-6-7 Z" fill="#9c6b3f"/>' +
+          '<rect x="172" y="69" width="5" height="17" rx="2.5" fill="#7d5531"/>' +
+          '<rect x="190" y="69" width="5" height="17" rx="2.5" fill="#7d5531"/>' +
+          '<circle cx="208" cy="40" r="12" fill="#a8753f"/>' +
+          '<ellipse cx="216" cy="47" rx="6.5" ry="5" fill="#c99a63"/>' +
+          '<circle cx="219" cy="47" r="3.2" fill="#e03b2c"/>' +
+          '<circle cx="205" cy="37" r="1.9" fill="#3a2414"/>' +
+          '<circle cx="213" cy="37" r="1.9" fill="#3a2414"/>' +
+          '<path d="M201 30 l-5-9 M196 21 l-7 1 M196 21 l-1-8 M214 30 l5-9 M219 21 l7 1 M219 21 l1-8" ' +
+            'stroke="#6b4524" stroke-width="2.8" stroke-linecap="round" fill="none"/>' +
+        '</g>' +
+        /* day keo */
+        '<path d="M96 58 q36-6 70-8" stroke="#8a6a46" stroke-width="2.4" fill="none" stroke-linecap="round"/>' +
+        /* xe truot */
+        '<path d="M28 78 q-6-2-6-8 0-10 12-10 h46 q10 0 13 9 l5 15 H34 Z" fill="#b32d20"/>' +
+        '<path d="M22 84 h84 q6 0 6-5 M106 84 q10 0 13-8" stroke="#8e1f16" stroke-width="5" ' +
+          'fill="none" stroke-linecap="round"/>' +
+        '<rect x="36" y="46" width="30" height="16" rx="3" fill="#0c6b3d"/>' +
+        '<path d="M51 46 v16 M36 54 h30" stroke="#ffcf4a" stroke-width="3"/>' +
+        /* ong gia Noel */
+        '<g>' +
+          '<path d="M74 70 q-4-22 14-22 q18 0 14 22 Z" fill="#c42a1c"/>' +
+          '<circle cx="88" cy="40" r="11" fill="#f3c9a4"/>' +
+          '<path d="M78 42 q10 16 20 0 q-10 7-20 0 Z" fill="#fff"/>' +
+          '<circle cx="84" cy="38" r="1.8" fill="#3a2414"/>' +
+          '<circle cx="92" cy="38" r="1.8" fill="#3a2414"/>' +
+          '<path d="M77 31 q11-12 22 0 Z" fill="#c42a1c"/>' +
+          '<path d="M75 31 h26" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>' +
+          '<circle cx="103" cy="27" r="4" fill="#fff"/>' +
+          '<path d="M99 31 q4-6 4-4" stroke="#c42a1c" stroke-width="4" stroke-linecap="round" fill="none"/>' +
+          '<path d="M100 58 q14-6 22-12" stroke="#f3c9a4" stroke-width="7" stroke-linecap="round" fill="none"/>' +
+        '</g>' +
+      '</svg></span>';
+    document.body.appendChild(xe);
+  }
 })();
