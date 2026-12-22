@@ -311,6 +311,16 @@
 
     var k2 = document.createElement('style');
     k2.textContent =
+      /* nen Giang sinh an phia sau + vien khung cho ca trang */
+      'html.noel{background:linear-gradient(160deg,#0b3a26 0%,#06291b 48%,#0a4428 100%)}' +
+      '@media (min-width:621px){html.noel{' +
+        'background:#06291b url(nen-noel.jpg) center center/cover fixed no-repeat}}' +
+      'html.noel body{max-width:calc(100% - 110px);margin:0 auto;' +
+        'box-shadow:0 0 0 2px rgba(214,174,86,.62),0 22px 64px rgba(0,0,0,.5)}' +
+      '@media (min-width:1500px){html.noel body{max-width:calc(100% - 190px)}}' +
+      '@media (max-width:1200px){html.noel body{max-width:calc(100% - 56px)}}' +
+      '@media (max-width:900px){html.noel body{max-width:calc(100% - 26px)}}' +
+      '@media (max-width:620px){html.noel body{max-width:calc(100% - 12px)}}' +
       /* goc trai duoi: cay thong + tuan loc */
       '#noel-goc{position:fixed;left:8px;bottom:-10px;z-index:49;pointer-events:none;opacity:.95;' +
         'width:150px;line-height:0;filter:drop-shadow(0 5px 12px rgba(10,60,40,.26))}' +
