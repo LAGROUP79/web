@@ -1117,6 +1117,63 @@
   }
   .gio-xong h4{margin:0 0 10px;font-size:19px;font-weight:500;color:var(--ink);}
   .gio-xong p{margin:0;font-size:14px;font-weight:300;color:var(--ink-soft);line-height:1.6;}
+
+  /* ============ TRANG TRI GIANG SINH (chi Le 22/12/2026) ============
+     Chi hien khi the <html> co class "noel" — doan ma cuoi trang tu bat theo ngay,
+     het mua la trang tro lai binh thuong, khong phai sua tay. */
+  .noel-dai{display:none;}
+  html.noel .noel-dai{display:block;}
+  .noel-dai{
+    background:linear-gradient(90deg,#8e1f16,#c42a1c 30%,#0e6b3e 70%,#0a5331);
+    color:#fff;font-size:13px;font-weight:500;
+  }
+  .noel-dai .container{
+    display:flex;align-items:center;justify-content:center;gap:11px;
+    padding:9px 24px;text-align:center;
+  }
+  .noel-dai b{font-weight:700;color:#ffdf8a;}
+  .noel-dai svg{flex:none;color:#ffdf8a;}
+  @media (prefers-reduced-motion: no-preference){
+    .noel-dai svg{animation:bong-xoay 10s linear infinite;}
+  }
+  @keyframes bong-xoay{to{transform:rotate(360deg);}}
+  .noel-hep{display:none;}
+  @media (max-width:680px){
+    .noel-dai{font-size:11.5px;}
+    .noel-dai .container{padding:8px 12px;gap:8px;}
+    .noel-rong{display:none;}
+    .noel-hep{display:inline;}
+  }
+  /* day den nhay duoi thanh dieu huong */
+  html.noel header.site::after{
+    content:"";position:absolute;left:0;right:0;bottom:-4px;height:4px;pointer-events:none;
+    background:repeating-linear-gradient(90deg,
+      #e03b2c 0 9px,transparent 9px 21px,
+      #ffcf4a 21px 30px,transparent 30px 42px,
+      #1f9c5d 42px 51px,transparent 51px 63px,
+      #4aa3e0 63px 72px,transparent 72px 84px);
+  }
+  @media (prefers-reduced-motion: no-preference){
+    html.noel header.site::after{animation:den-nhay 2.4s ease-in-out infinite;}
+  }
+  @keyframes den-nhay{0%,100%{opacity:1;}50%{opacity:.35;}}
+  /* tuyet roi */
+  #tuyet{display:none;}
+  html.noel #tuyet{
+    display:block;position:fixed;inset:0;z-index:50;pointer-events:none;overflow:hidden;
+  }
+  #tuyet i{
+    position:absolute;top:-20px;display:block;border-radius:50%;
+    background:#fff;box-shadow:0 0 6px rgba(255,255,255,.95),0 1px 4px rgba(10,60,40,.28);
+    animation-name:tuyet-roi;animation-timing-function:linear;animation-iteration-count:infinite;
+  }
+  @keyframes tuyet-roi{
+    0%{transform:translate3d(0,-20px,0);opacity:0;}
+    8%{opacity:.9;}
+    92%{opacity:.9;}
+    100%{transform:translate3d(var(--lech,16px),104vh,0);opacity:0;}
+  }
+  @media (prefers-reduced-motion: reduce){ html.noel #tuyet{display:none;} }
 </style>
 
 <!-- ============ TOP BAR ============ -->
@@ -1130,6 +1187,16 @@
       <a href="mailto:Yensaolanest79@gmail.com">Yensaolanest79@gmail.com</a>
       <a href="tel:02586278627"><strong style="color:var(--gold-bright);font-weight:600;">Hotline: 025.8627.8627</strong></a>
     </div>
+  </div>
+</div>
+
+<!-- ============ DAI GIANG SINH (tu an khi het mua) ============ -->
+<div class="noel-dai">
+  <div class="container">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/><path d="M12 6.5l-2 1.8M12 6.5l2 1.8M12 17.5l-2-1.8M12 17.5l2-1.8M6.5 12l1.8-2M6.5 12l1.8 2M17.5 12l-1.8-2M17.5 12l-1.8 2"/></svg>
+    <span class="noel-rong"><b>Giáng sinh an lành</b> — Yến Sào Lanest xin chúc gia đình anh chị một mùa Noel ấm áp, nhiều sức khỏe.</span>
+    <span class="noel-hep"><b>Giáng sinh an lành</b> — chúc anh chị mùa Noel ấm áp</span>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/><path d="M12 6.5l-2 1.8M12 6.5l2 1.8M12 17.5l-2-1.8M12 17.5l2-1.8M6.5 12l1.8-2M6.5 12l1.8 2M17.5 12l-1.8-2M17.5 12l-1.8 2"/></svg>
   </div>
 </div>
 
@@ -5720,6 +5787,44 @@
     bang.addEventListener('touchstart', function () { hoan(6000); }, { passive: true });
     bang.addEventListener('wheel', function () { hoan(4000); }, { passive: true });
   }
+})();
+</script>
+
+<!-- ============ TUYET GIANG SINH ============ -->
+<div id="tuyet" aria-hidden="true"></div>
+<script>
+/* Trang tri Giang sinh (chi Le 22/12/2026).
+   Tu bat tu 15/12 den 02/01, het mua tu tat — khong phai sua tay.
+   Muon xem thu hay tat som: them ?noel=1 hoac ?noel=0 vao duoi dia chi trang. */
+(function () {
+  var d = new Date(), thang = d.getMonth() + 1, ngay = d.getDate();
+  var bat = (thang === 12 && ngay >= 15) || (thang === 1 && ngay <= 2);
+  try {
+    var ep = new URLSearchParams(location.search).get('noel');
+    if (ep === '1') bat = true;
+    if (ep === '0') bat = false;
+  } catch (e) {}
+  if (!bat) return;
+  document.documentElement.classList.add('noel');
+
+  var it = matchMedia('(prefers-reduced-motion: reduce)');
+  if (it && it.matches) return;                       /* may tat chuyen dong: khong roi tuyet */
+  var khung = document.getElementById('tuyet');
+  if (!khung) return;
+  var so = innerWidth < 760 ? 16 : 30;                /* dien thoai it bong cho nhe may */
+  var html = '';
+  for (var i = 0; i < so; i++) {
+    var to = (Math.random() * 4 + 3).toFixed(1);      /* 3 – 7 px */
+    var trai = (Math.random() * 100).toFixed(2);
+    var lau = (Math.random() * 9 + 9).toFixed(1);     /* 9 – 18 giay */
+    var cho = (Math.random() * 14).toFixed(1);
+    var lech = Math.round(Math.random() * 90 - 45);   /* bay nghieng trai/phai */
+    var mo = (Math.random() * .35 + .55).toFixed(2);
+    html += '<i style="left:' + trai + '%;width:' + to + 'px;height:' + to + 'px;'
+          + 'opacity:' + mo + ';--lech:' + lech + 'px;'
+          + 'animation-duration:' + lau + 's;animation-delay:-' + cho + 's"></i>';
+  }
+  khung.innerHTML = html;
 })();
 </script>
 

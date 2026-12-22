@@ -232,3 +232,74 @@
   if (!tin.length) tin.push({vai: 'bot', nd: CHAO, ts: 0});
   tin.forEach(veTin); veGoiY(); trangThai(); henHoi();
 })();
+
+/* ===== Trang tri Giang sinh cho moi trang co gan file nay (chi Le 22/12/2026) =====
+   Tu bat 15/12 – 02/01, het mua tu tat. Xem thu: them ?noel=1 ; tat som: ?noel=0
+   Trang chu da co san phan trang tri trong index.html nen o day bo qua. */
+(function () {
+  if (window.__lanestNoel) return;
+  var d = new Date(), thang = d.getMonth() + 1, ngay = d.getDate();
+  var bat = (thang === 12 && ngay >= 15) || (thang === 1 && ngay <= 2);
+  try {
+    var ep = new URLSearchParams(location.search).get('noel');
+    if (ep === '1') bat = true;
+    if (ep === '0') bat = false;
+  } catch (e) {}
+  if (!bat || !document.body) return;
+  window.__lanestNoel = 1;
+  document.documentElement.classList.add('noel');
+  if (document.querySelector('.noel-dai')) return;     /* trang chu: da trang tri san */
+
+  var BONG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/><path d="M12 6.5l-2 1.8M12 6.5l2 1.8M12 17.5l-2-1.8M12 17.5l2-1.8M6.5 12l1.8-2M6.5 12l1.8 2M17.5 12l-1.8-2M17.5 12l-1.8 2"/></svg>';
+  var k = document.createElement('style');
+  k.textContent =
+    '.noel-dai{background:linear-gradient(90deg,#8e1f16,#c42a1c 30%,#0e6b3e 70%,#0a5331);color:#fff;font-size:13px;font-weight:500}' +
+    '.noel-dai .noel-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:11px;padding:9px 20px;text-align:center;line-height:1.45}' +
+    '.noel-dai b{font-weight:700;color:#ffdf8a}.noel-dai svg{flex:none;color:#ffdf8a}' +
+    '.noel-den{height:4px;background:repeating-linear-gradient(90deg,#e03b2c 0 9px,transparent 9px 21px,#ffcf4a 21px 30px,transparent 30px 42px,#1f9c5d 42px 51px,transparent 51px 63px,#4aa3e0 63px 72px,transparent 72px 84px)}' +
+    '#tuyet{position:fixed;inset:0;z-index:50;pointer-events:none;overflow:hidden}' +
+    '#tuyet i{position:absolute;top:-20px;display:block;border-radius:50%;background:#fff;' +
+      'box-shadow:0 0 6px rgba(255,255,255,.95),0 1px 4px rgba(10,60,40,.28);' +
+      'animation-name:tuyet-roi;animation-timing-function:linear;animation-iteration-count:infinite}' +
+    '@keyframes tuyet-roi{0%{transform:translate3d(0,-20px,0);opacity:0}8%{opacity:.9}92%{opacity:.9}' +
+      '100%{transform:translate3d(var(--lech,16px),104vh,0);opacity:0}}' +
+    '@keyframes bong-xoay{to{transform:rotate(360deg)}}' +
+    '@keyframes den-nhay{0%,100%{opacity:1}50%{opacity:.35}}' +
+    '@media (prefers-reduced-motion: no-preference){.noel-dai svg{animation:bong-xoay 10s linear infinite}' +
+      '.noel-den{animation:den-nhay 2.4s ease-in-out infinite}}' +
+    '@media (prefers-reduced-motion: reduce){#tuyet{display:none}}' +
+    '@media (max-width:680px){.noel-dai{font-size:11.5px}.noel-dai .noel-in{padding:8px 12px;gap:8px}}';
+  document.head.appendChild(k);
+
+  var dai = document.createElement('div');
+  dai.className = 'noel-dai';
+  dai.setAttribute('aria-hidden', 'true');
+  dai.innerHTML = '<div class="noel-in">' + BONG +
+    '<span><b>Giáng sinh an lành</b> — Yến Sào Lanest chúc gia đình anh chị mùa Noel ấm áp, nhiều sức khỏe.</span>' +
+    BONG + '</div>';
+  document.body.insertBefore(dai, document.body.firstChild);
+
+  var dau = document.querySelector('header');
+  if (dau && dau.parentNode) {
+    var den = document.createElement('div');
+    den.className = 'noel-den';
+    den.setAttribute('aria-hidden', 'true');
+    dau.parentNode.insertBefore(den, dau.nextSibling);
+  }
+
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var khung = document.createElement('div');
+  khung.id = 'tuyet';
+  khung.setAttribute('aria-hidden', 'true');
+  var so = innerWidth < 760 ? 16 : 30, html = '';
+  for (var i = 0; i < so; i++) {
+    html += '<i style="left:' + (Math.random() * 100).toFixed(2) + '%;'
+      + 'width:' + (Math.random() * 4 + 3).toFixed(1) + 'px;height:' + (Math.random() * 4 + 3).toFixed(1) + 'px;'
+      + 'opacity:' + (Math.random() * .35 + .55).toFixed(2) + ';'
+      + '--lech:' + Math.round(Math.random() * 90 - 45) + 'px;'
+      + 'animation-duration:' + (Math.random() * 9 + 9).toFixed(1) + 's;'
+      + 'animation-delay:-' + (Math.random() * 14).toFixed(1) + 's"></i>';
+  }
+  khung.innerHTML = html;
+  document.body.appendChild(khung);
+})();
