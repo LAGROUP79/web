@@ -43,19 +43,28 @@
     background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='white'><path d='M8 5v14l11-7z'/></svg>");
     background-repeat:no-repeat;background-position:center;
   }
-  .cny-noi{display:flex;flex-direction:column;gap:8px;padding:14px 16px 14px;flex:1}
+  .cny-noi{display:flex;flex-direction:column;gap:7px;padding:15px 17px 15px;flex:1}
   .cny-the:hover{box-shadow:0 10px 26px rgba(10,60,40,.13);transform:translateY(-3px);border-color:#c9a227}
-  .cny-dau{display:flex;align-items:center;gap:8px;font-size:11.5px;color:#8b948d}
+  .cny-dau{display:flex;align-items:center;gap:8px;font-size:11px;color:#8b948d}
   .cny-nhan{
-    display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    display:inline-block;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
     padding:3px 9px;border-radius:99px;background:#e9f3ec;color:#006b3f;
   }
   .cny-the[data-loai="SAN_PHAM"] .cny-nhan{background:#fbf1dd;color:#95670d}
-  .cny-tieu{
-    font-family:"Cormorant Garamond",serif;font-size:19.5px;font-weight:600;line-height:1.3;
-    color:#1d2a22;margin:0;
+  /* .cny-the .cny-tieu: phai cu the hon ".bv-than h2" cua trang bai viet, khong la chu bi phong to */
+  .cny-the .cny-tieu{
+    font-family:"Cormorant Garamond",serif;font-size:16.5px;font-weight:600;line-height:1.4;
+    letter-spacing:.004em;color:#1d2a22;margin:2px 0 0;
+    display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
   }
-  .cny-xem{margin-top:auto;font-size:13px;font-weight:600;color:#1f5f9e}
+  .cny-tom{
+    font-size:12.5px;line-height:1.62;color:#6e7872;margin:0;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  }
+  .cny-xem{
+    margin-top:auto;padding-top:11px;border-top:1px solid #f0eadd;
+    font-size:12px;font-weight:600;letter-spacing:.02em;color:#1f5f9e;
+  }
   .cny-an{display:none}
   .cny-them{
     display:block;margin:18px auto 0;border:1px solid #dcd6c6;background:#fff;color:#006b3f;
@@ -94,7 +103,7 @@
       <p class="bv-crumb"><a href="index.html">Trang chủ</a> &nbsp;›&nbsp; Chuyện nghề yến</p>
       <span class="bv-nhan">Chia sẻ kiến thức</span>
       <h1>Chuyện nghề yến</h1>
-      <p class="bv-ngay">Yến Sào Lanest · Cập nhật 24/12/2026 · 72 bài</p>
+      <p class="bv-ngay">Yến Sào Lanest · Cập nhật 25/12/2026 · 72 bài</p>
     </div>
   </div>
 
@@ -114,7 +123,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1499503755701910.jpg" alt="📦 ĐỪNG ĐỢI CẬN TẾT MỚI NHẬP HÀNG – CHỦ ĐỘNG SỚM, AN TÂM CHẠY ĐƠN! Cận Tết là thời điểm nhu cầu mua sắm tăng cao, nhưng…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>24/12/2026</span>
-            <h2 class="cny-tieu">📦 ĐỪNG ĐỢI CẬN TẾT MỚI NHẬP HÀNG – CHỦ ĐỘNG SỚM, AN TÂM CHẠY ĐƠN! Cận Tết là thời điểm nhu cầu mua sắm tăng cao, nhưng…</h2>
+            <h2 class="cny-tieu">📦 ĐỪNG ĐỢI CẬN TẾT MỚI NHẬP HÀNG – CHỦ ĐỘNG SỚM, AN TÂM CHẠY ĐƠN!</h2>
+            <span class="cny-tom">Cận Tết là thời điểm nhu cầu mua sắm tăng cao, nhưng…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -122,7 +132,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1498704579115161.jpg" alt="🎁 HỘP QUÀ YẾN SÀO CAO CẤP LANEST – TRAO QUÀ SỨC KHỎE, GỬI TRỌN YÊU THƯƠNG Đang tìm một món quà vừa sang trọng, vừa…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>23/12/2026</span>
-            <h2 class="cny-tieu">🎁 HỘP QUÀ YẾN SÀO CAO CẤP LANEST – TRAO QUÀ SỨC KHỎE, GỬI TRỌN YÊU THƯƠNG Đang tìm một món quà vừa sang trọng, vừa…</h2>
+            <h2 class="cny-tieu">🎁 HỘP QUÀ YẾN SÀO CAO CẤP LANEST – TRAO QUÀ SỨC KHỎE, GỬI TRỌN YÊU THƯƠNG</h2>
+            <span class="cny-tom">Đang tìm một món quà vừa sang trọng, vừa…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -130,7 +141,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1496314479354171.jpg" alt="📦 100 SET TAI YẾN TINH CHẾ – LANEST CHUẨN BỊ ĐƠN HÀNG CHO KHÁCH! Một đơn hàng số lượng lớn đã được Lanest cẩn thận…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>21/12/2026</span>
-            <h2 class="cny-tieu">📦 100 SET TAI YẾN TINH CHẾ – LANEST CHUẨN BỊ ĐƠN HÀNG CHO KHÁCH! Một đơn hàng số lượng lớn đã được Lanest cẩn thận…</h2>
+            <h2 class="cny-tieu">📦 100 SET TAI YẾN TINH CHẾ – LANEST CHUẨN BỊ ĐƠN HÀNG CHO KHÁCH!</h2>
+            <span class="cny-tom">Một đơn hàng số lượng lớn đã được Lanest cẩn thận…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -138,7 +150,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1858360539629199.jpg" alt="Trong miếu thờ tổ nghề yến có riêng một bát hương. Thắp cho ai? 🕯️ Trong bài về yến Cù Lao Chàm, Báo Đầu tư (2013) kể…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>20/12/2026</span>
-            <h2 class="cny-tieu">Trong miếu thờ tổ nghề yến có riêng một bát hương. Thắp cho ai? 🕯️ Trong bài về yến Cù Lao Chàm, Báo Đầu tư (2013) kể…</h2>
+            <h2 class="cny-tieu">Trong miếu thờ tổ nghề yến có riêng một bát hương.</h2>
+            <span class="cny-tom">Thắp cho ai? 🕯️ Trong bài về yến Cù Lao Chàm, Báo Đầu tư (2013) kể…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -146,7 +159,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1494237599561859.jpg" alt="💛 YẾN TINH CHẾ LANEST – CHỌN ĐIỀU CHẤT LƯỢNG NHẤT CHO NGƯỜI THÂN Một chén yến tự tay chưng, một chút quan tâm dành cho…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>19/12/2026</span>
-            <h2 class="cny-tieu">💛 YẾN TINH CHẾ LANEST – CHỌN ĐIỀU CHẤT LƯỢNG NHẤT CHO NGƯỜI THÂN Một chén yến tự tay chưng, một chút quan tâm dành cho…</h2>
+            <h2 class="cny-tieu">💛 YẾN TINH CHẾ LANEST – CHỌN ĐIỀU CHẤT LƯỢNG NHẤT CHO NGƯỜI THÂN</h2>
+            <span class="cny-tom">Một chén yến tự tay chưng, một chút quan tâm dành cho…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -154,7 +168,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1857708399694413.jpg" alt="Tổ yến thời xưa: từ hàng xuất khẩu Đàng Trong tới quốc yến triều Nguyễn 📜 • Theo báo Sài Gòn Giải Phóng: thời các chúa…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>19/12/2026</span>
-            <h2 class="cny-tieu">Tổ yến thời xưa: từ hàng xuất khẩu Đàng Trong tới quốc yến triều Nguyễn 📜 • Theo báo Sài Gòn Giải Phóng: thời các chúa…</h2>
+            <h2 class="cny-tieu">Tổ yến thời xưa:</h2>
+            <span class="cny-tom">từ hàng xuất khẩu Đàng Trong tới quốc yến triều Nguyễn 📜 • Theo báo Sài Gòn Giải Phóng: thời…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -162,7 +177,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1493227546329531.jpg" alt="✨ TRỌN VỊ YẾN THẬT – CHỌN YẾN HŨ NGUYÊN CHẤT 100% LANEST Mỗi hũ chứa 1,5g tổ yến, tương đương 15g yến tươi, kết hợp…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>18/12/2026</span>
-            <h2 class="cny-tieu">✨ TRỌN VỊ YẾN THẬT – CHỌN YẾN HŨ NGUYÊN CHẤT 100% LANEST Mỗi hũ chứa 1,5g tổ yến, tương đương 15g yến tươi, kết hợp…</h2>
+            <h2 class="cny-tieu">✨ TRỌN VỊ YẾN THẬT – CHỌN YẾN HŨ NGUYÊN CHẤT 100% LANEST</h2>
+            <span class="cny-tom">Mỗi hũ chứa 1,5g tổ yến, tương đương 15g yến tươi, kết hợp…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -170,7 +186,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1492199076432378.jpg" alt="🎁 BỘ SƯU TẬP VỎ HỘP YẾN HŨ LANEST Cùng khám phá những mẫu vỏ hộp yến hũ tại Lanest với đa dạng kiểu dáng, màu sắc và…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>17/12/2026</span>
-            <h2 class="cny-tieu">🎁 BỘ SƯU TẬP VỎ HỘP YẾN HŨ LANEST Cùng khám phá những mẫu vỏ hộp yến hũ tại Lanest với đa dạng kiểu dáng, màu sắc và…</h2>
+            <h2 class="cny-tieu">🎁 BỘ SƯU TẬP VỎ HỘP YẾN HŨ LANEST</h2>
+            <span class="cny-tom">Cùng khám phá những mẫu vỏ hộp yến hũ tại Lanest với đa dạng kiểu dáng, màu sắc và…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -178,7 +195,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1491178953201057.jpg" alt="🏭 LANEST VÀO MÙA CAO ĐIỂM TẾT – KHU SẢN XUẤT TẤT BẬT HẾT CÔNG SUẤT! Tết đang đến rất gần, cũng là lúc khu sản xuất…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>16/12/2026</span>
-            <h2 class="cny-tieu">🏭 LANEST VÀO MÙA CAO ĐIỂM TẾT – KHU SẢN XUẤT TẤT BẬT HẾT CÔNG SUẤT! Tết đang đến rất gần, cũng là lúc khu sản xuất…</h2>
+            <h2 class="cny-tieu">🏭 LANEST VÀO MÙA CAO ĐIỂM TẾT – KHU SẢN XUẤT TẤT BẬT HẾT CÔNG SUẤT!</h2>
+            <span class="cny-tom">Tết đang đến rất gần, cũng là lúc khu sản xuất…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -186,7 +204,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1490170926635193.jpg" alt="🧧 XUÂN ĐINH MÙI 2027: LANEST RA MẮT 16 SET QUÀ TẾT, ĐẶT SỚM ĐỂ NHẬN QUÀ KỊP TẾT 🧧 Tết năm nay đến sớm. Mùng 1 Tết rơi…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>15/12/2026</span>
-            <h2 class="cny-tieu">🧧 XUÂN ĐINH MÙI 2027: LANEST RA MẮT 16 SET QUÀ TẾT, ĐẶT SỚM ĐỂ NHẬN QUÀ KỊP TẾT 🧧 Tết năm nay đến sớm. Mùng 1 Tết rơi…</h2>
+            <h2 class="cny-tieu">🧧 XUÂN ĐINH MÙI 2027: LANEST RA MẮT 16 SET QUÀ TẾT, ĐẶT SỚM ĐỂ NHẬN QUÀ KỊP TẾT 🧧</h2>
+            <span class="cny-tom">Tết năm nay đến sớm. Mùng 1 Tết rơi…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -194,7 +213,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1488979270087692.jpg" alt="🏭 1 NGÀY NĂNG SUẤT CỦA LANEST VÀO MÙA CAO ĐIỂM CUỐI NĂM Cuối năm là thời điểm kho hàng Lanest luôn tất bật với những…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>14/12/2026</span>
-            <h2 class="cny-tieu">🏭 1 NGÀY NĂNG SUẤT CỦA LANEST VÀO MÙA CAO ĐIỂM CUỐI NĂM Cuối năm là thời điểm kho hàng Lanest luôn tất bật với những…</h2>
+            <h2 class="cny-tieu">🏭 1 NGÀY NĂNG SUẤT CỦA LANEST VÀO MÙA CAO ĐIỂM CUỐI NĂM</h2>
+            <span class="cny-tom">Cuối năm là thời điểm kho hàng Lanest luôn tất bật với những…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -202,7 +222,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1486882793630673.jpg" alt="Dạ mấy cái này em làm được ạ 🥰 🏢 CÔNG TY TNHH YẾN SÀO LANEST 💚 Trao sức khỏe – Trao yêu thương 🌐 Website…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>12/12/2026</span>
-            <h2 class="cny-tieu">Dạ mấy cái này em làm được ạ 🥰 🏢 CÔNG TY TNHH YẾN SÀO LANEST 💚 Trao sức khỏe – Trao yêu thương 🌐 Website…</h2>
+            <h2 class="cny-tieu">Dạ mấy cái này em làm được ạ 🥰 🏢 CÔNG TY TNHH YẾN SÀO LANEST 💚 Trao sức khỏe –…</h2>
+            <span class="cny-tom">Trao yêu thương 🌐 Website…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -210,7 +231,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1485863690399250.jpg" alt="🎁 CHÍNH THỨC RA MẮT HỘP QUÀ PHÚ QUÝ LANEST – TRAO QUÀ SỨC KHỎE, GỬI TRỌN TÂM GIAO! Tết 2027 đang đến gần, bạn đã chọn…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>11/12/2026</span>
-            <h2 class="cny-tieu">🎁 CHÍNH THỨC RA MẮT HỘP QUÀ PHÚ QUÝ LANEST – TRAO QUÀ SỨC KHỎE, GỬI TRỌN TÂM GIAO! Tết 2027 đang đến gần, bạn đã chọn…</h2>
+            <h2 class="cny-tieu">🎁 CHÍNH THỨC RA MẮT HỘP QUÀ PHÚ QUÝ LANEST – TRAO QUÀ SỨC KHỎE, GỬI TRỌN TÂM GIAO!</h2>
+            <span class="cny-tom">Tết 2027 đang đến gần, bạn đã chọn…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -218,7 +240,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1484756270509992.jpg" alt="&quot;Yến gì mà vàng óng vậy? Bỏ màu hả?&quot; 🧐 Câu này Lanest được hỏi gần như mỗi ngày. Hôm nay bên em trả lời một lần cho rõ…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>10/12/2026</span>
-            <h2 class="cny-tieu">&quot;Yến gì mà vàng óng vậy? Bỏ màu hả?&quot; 🧐 Câu này Lanest được hỏi gần như mỗi ngày. Hôm nay bên em trả lời một lần cho rõ…</h2>
+            <h2 class="cny-tieu">&quot;Yến gì mà vàng óng vậy?</h2>
+            <span class="cny-tom">Bỏ màu hả?&quot; 🧐 Câu này Lanest được hỏi gần như mỗi ngày. Hôm nay bên em trả lời một lần cho rõ…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -226,7 +249,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1844639334334653.jpg" alt="Trong nhà yến, có khi người ta gắn sẵn cả tổ yến giả bằng nhựa. Để làm gì? 🪺 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>09/12/2026</span>
-            <h2 class="cny-tieu">Trong nhà yến, có khi người ta gắn sẵn cả tổ yến giả bằng nhựa. Để làm gì? 🪺 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn…</h2>
+            <h2 class="cny-tieu">Trong nhà yến, có khi người ta gắn sẵn cả tổ yến giả bằng nhựa.</h2>
+            <span class="cny-tom">Để làm gì? 🪺 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -234,7 +258,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1478952314423721.jpg" alt="Thật vui khi được đón tiếp cô Hồng Hải ghé thăm sau bao năm đồng hành cùng Lanest. Cảm ơn cô vì từ những ngày đầu em…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>05/12/2026</span>
-            <h2 class="cny-tieu">Thật vui khi được đón tiếp cô Hồng Hải ghé thăm sau bao năm đồng hành cùng Lanest. Cảm ơn cô vì từ những ngày đầu em…</h2>
+            <h2 class="cny-tieu">Thật vui khi được đón tiếp cô Hồng Hải ghé thăm sau bao năm đồng hành cùng Lanest.</h2>
+            <span class="cny-tom">Cảm ơn cô vì từ những ngày đầu em…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -242,7 +267,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1839843481480905.jpg" alt="Nghỉ việc, dồn gần 1 tỷ đồng xây nhà yến. Chim có về không? 🏠 Theo báo Nông nghiệp và Môi trường: cuối năm 2009, một…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>05/12/2026</span>
-            <h2 class="cny-tieu">Nghỉ việc, dồn gần 1 tỷ đồng xây nhà yến. Chim có về không? 🏠 Theo báo Nông nghiệp và Môi trường: cuối năm 2009, một…</h2>
+            <h2 class="cny-tieu">Nghỉ việc, dồn gần 1 tỷ đồng xây nhà yến.</h2>
+            <span class="cny-tom">Chim có về không? 🏠 Theo báo Nông nghiệp và Môi trường: cuối năm 2009, một…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -250,7 +276,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1839477854850801.jpg" alt="Năm 1998, Malaysia có 900 nhà yến. 15 năm sau là bao nhiêu? 🏠 Theo Audubon: Malaysia có 900 nhà yến năm 1998, tới năm…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>05/12/2026</span>
-            <h2 class="cny-tieu">Năm 1998, Malaysia có 900 nhà yến. 15 năm sau là bao nhiêu? 🏠 Theo Audubon: Malaysia có 900 nhà yến năm 1998, tới năm…</h2>
+            <h2 class="cny-tieu">Năm 1998, Malaysia có 900 nhà yến.</h2>
+            <span class="cny-tom">15 năm sau là bao nhiêu? 🏠 Theo Audubon: Malaysia có 900 nhà yến năm 1998, tới năm…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -258,7 +285,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1840025071462746.jpg" alt="Có những quả trứng chim yến được một loài chim khác ấp hộ. Không phải chim én đâu! 🥚 Theo trang Inside Indonesia: người…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>05/12/2026</span>
-            <h2 class="cny-tieu">Có những quả trứng chim yến được một loài chim khác ấp hộ. Không phải chim én đâu! 🥚 Theo trang Inside Indonesia: người…</h2>
+            <h2 class="cny-tieu">Có những quả trứng chim yến được một loài chim khác ấp hộ.</h2>
+            <span class="cny-tom">Không phải chim én đâu! 🥚 Theo trang Inside Indonesia: người…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -266,7 +294,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1838539774944609.jpg" alt="Ấp trứng chim yến bằng máy? Năm 2006 đã có người thử. 🥚 Theo báo Nhân Dân: năm 2006, một đề tài ở Khánh Hòa ấp trứng…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>04/12/2026</span>
-            <h2 class="cny-tieu">Ấp trứng chim yến bằng máy? Năm 2006 đã có người thử. 🥚 Theo báo Nhân Dân: năm 2006, một đề tài ở Khánh Hòa ấp trứng…</h2>
+            <h2 class="cny-tieu">Ấp trứng chim yến bằng máy?</h2>
+            <span class="cny-tom">Năm 2006 đã có người thử. 🥚 Theo báo Nhân Dân: năm 2006, một đề tài ở Khánh Hòa ấp trứng…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -274,7 +303,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1838201238311796.jpg" alt="Chim yến làm tổ trong nhà người, những ghi chép đầu tiên là ở… nhà phụ và cống. 🏚️ Theo Audubon: những báo cáo đầu tiên…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>04/12/2026</span>
-            <h2 class="cny-tieu">Chim yến làm tổ trong nhà người, những ghi chép đầu tiên là ở… nhà phụ và cống. 🏚️ Theo Audubon: những báo cáo đầu tiên…</h2>
+            <h2 class="cny-tieu">Chim yến làm tổ trong nhà người, những ghi chép đầu tiên là ở…</h2>
+            <span class="cny-tom">nhà phụ và cống. 🏚️ Theo Audubon: những báo cáo đầu tiên…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -282,7 +312,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1477656131220006.jpg" alt="🎋 TẾT ĐẾN GẦN – CƠ HỘI KINH DOANH KHÔNG CHỜ ĐỢI! Anh/chị đang tìm kiếm một mặt hàng tiềm năng để kinh doanh mùa Tết?…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>04/12/2026</span>
-            <h2 class="cny-tieu">🎋 TẾT ĐẾN GẦN – CƠ HỘI KINH DOANH KHÔNG CHỜ ĐỢI! Anh/chị đang tìm kiếm một mặt hàng tiềm năng để kinh doanh mùa Tết?…</h2>
+            <h2 class="cny-tieu">🎋 TẾT ĐẾN GẦN – CƠ HỘI KINH DOANH KHÔNG CHỜ ĐỢI!</h2>
+            <span class="cny-tom">Anh/chị đang tìm kiếm một mặt hàng tiềm năng để kinh doanh mùa Tết?…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -290,7 +321,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1838725164926070.jpg" alt="Nhỏ xíu thôi, mà làm méo tổ yến, hại cả chim non. Đó là ai? 🐜 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi (2023) kể…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>04/12/2026</span>
-            <h2 class="cny-tieu">Nhỏ xíu thôi, mà làm méo tổ yến, hại cả chim non. Đó là ai? 🐜 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi (2023) kể…</h2>
+            <h2 class="cny-tieu">Nhỏ xíu thôi, mà làm méo tổ yến, hại cả chim non.</h2>
+            <span class="cny-tom">Đó là ai? 🐜 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi (2023) kể…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -298,7 +330,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1837322228399697.jpg" alt="Xây nhà yến xong, chưa đầy một tháng đã có chim về làm tổ. Chuyện ở đâu? 🐦 Theo báo VnEconomy (bài năm 2007): một nhà…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>03/12/2026</span>
-            <h2 class="cny-tieu">Xây nhà yến xong, chưa đầy một tháng đã có chim về làm tổ. Chuyện ở đâu? 🐦 Theo báo VnEconomy (bài năm 2007): một nhà…</h2>
+            <h2 class="cny-tieu">Xây nhà yến xong, chưa đầy một tháng đã có chim về làm tổ.</h2>
+            <span class="cny-tom">Chuyện ở đâu? 🐦 Theo báo VnEconomy (bài năm 2007): một nhà…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -306,7 +339,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1837497511715502.jpg" alt="Chim yến với con dơi, có ở chung một nhà được không? 🦇 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi (2023) ghi: nhìn…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>03/12/2026</span>
-            <h2 class="cny-tieu">Chim yến với con dơi, có ở chung một nhà được không? 🦇 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi (2023) ghi: nhìn…</h2>
+            <h2 class="cny-tieu">Chim yến với con dơi, có ở chung một nhà được không?</h2>
+            <span class="cny-tom">🦇 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi (2023) ghi: nhìn…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -314,7 +348,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1836966248435295.jpg" alt="Ống thông gió trong nhà yến không để thẳng: miệng ống phía trong phải úp co xuống sát tường. Vì sao? 🌬️ Theo Sổ tay kỹ…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>03/12/2026</span>
-            <h2 class="cny-tieu">Ống thông gió trong nhà yến không để thẳng: miệng ống phía trong phải úp co xuống sát tường. Vì sao? 🌬️ Theo Sổ tay kỹ…</h2>
+            <h2 class="cny-tieu">Ống thông gió trong nhà yến không để thẳng:</h2>
+            <span class="cny-tom">miệng ống phía trong phải úp co xuống sát tường. Vì sao? 🌬️ Theo Sổ tay kỹ…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -322,7 +357,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1476685431317076.jpg" alt="BIẾT ƠN VÌ CÓ CƠ HỘI ĐƯỢC SẺ CHIA! ❤️ Lanest trân trọng cảm ơn Ban Quản lý Khu đô thị Vùng 4 Cam Ranh đã kết nối và tạo…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>03/12/2026</span>
-            <h2 class="cny-tieu">BIẾT ƠN VÌ CÓ CƠ HỘI ĐƯỢC SẺ CHIA! ❤️ Lanest trân trọng cảm ơn Ban Quản lý Khu đô thị Vùng 4 Cam Ranh đã kết nối và tạo…</h2>
+            <h2 class="cny-tieu">BIẾT ƠN VÌ CÓ CƠ HỘI ĐƯỢC SẺ CHIA! ❤️</h2>
+            <span class="cny-tom">Lanest trân trọng cảm ơn Ban Quản lý Khu đô thị Vùng 4 Cam Ranh đã kết nối và tạo…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -330,7 +366,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1475491124769840.jpg" alt="🏭 KHÁM PHÁ KHU VỰC THÀNH PHẨM TẠI LANEST – PHẦN 2 Tiếp nối hành trình khám phá xưởng Lanest, cùng tìm hiểu những công…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>02/12/2026</span>
-            <h2 class="cny-tieu">🏭 KHÁM PHÁ KHU VỰC THÀNH PHẨM TẠI LANEST – PHẦN 2 Tiếp nối hành trình khám phá xưởng Lanest, cùng tìm hiểu những công…</h2>
+            <h2 class="cny-tieu">🏭 KHÁM PHÁ KHU VỰC THÀNH PHẨM TẠI LANEST – PHẦN 2</h2>
+            <span class="cny-tom">Tiếp nối hành trình khám phá xưởng Lanest, cùng tìm hiểu những công…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -338,7 +375,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1832643228867597.jpg" alt="Việt Nam có 9 loài chim yến, chỉ 2 loài cho tổ ăn được 🪺 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi (2023) ghi…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>29/11/2026</span>
-            <h2 class="cny-tieu">Việt Nam có 9 loài chim yến, chỉ 2 loài cho tổ ăn được 🪺 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi (2023) ghi…</h2>
+            <h2 class="cny-tieu">Việt Nam có 9 loài chim yến, chỉ 2 loài cho tổ ăn được 🪺 Sổ tay kỹ thuật nuôi chim…</h2>
+            <span class="cny-tom">yến của Cục Chăn nuôi (2023) ghi…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -346,7 +384,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1470524185266534.jpg" alt="📸 TRAO GIÁ TRỊ THẬT TỪ NHỮNG HÌNH ẢNH CHÂN THẬT Tại Lanest, mỗi hình ảnh yến thô gửi đến khách hàng đều được ghi lại…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>28/11/2026</span>
-            <h2 class="cny-tieu">📸 TRAO GIÁ TRỊ THẬT TỪ NHỮNG HÌNH ẢNH CHÂN THẬT Tại Lanest, mỗi hình ảnh yến thô gửi đến khách hàng đều được ghi lại…</h2>
+            <h2 class="cny-tieu">📸 TRAO GIÁ TRỊ THẬT TỪ NHỮNG HÌNH ẢNH CHÂN THẬT</h2>
+            <span class="cny-tom">Tại Lanest, mỗi hình ảnh yến thô gửi đến khách hàng đều được ghi lại…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -354,7 +393,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1829581315840455.jpg" alt="Gọi &quot;yến sào&quot; bao năm, bạn có biết chữ &quot;sào&quot; nghĩa là gì? 🪺 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi (2023)…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>27/11/2026</span>
-            <h2 class="cny-tieu">Gọi &quot;yến sào&quot; bao năm, bạn có biết chữ &quot;sào&quot; nghĩa là gì? 🪺 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi (2023)…</h2>
+            <h2 class="cny-tieu">Gọi &quot;yến sào&quot; bao năm, bạn có biết chữ &quot;sào&quot; nghĩa là gì?</h2>
+            <span class="cny-tom">🪺 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi (2023)…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -362,7 +402,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1829911795807407.jpg" alt="Tổ yến không trắng tinh, mà ngả màu kem, cam vàng: có phải yến hỏng? 🪺 Bảng chỉ tiêu tổ yến sơ chế, trích trong Sổ tay…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>27/11/2026</span>
-            <h2 class="cny-tieu">Tổ yến không trắng tinh, mà ngả màu kem, cam vàng: có phải yến hỏng? 🪺 Bảng chỉ tiêu tổ yến sơ chế, trích trong Sổ tay…</h2>
+            <h2 class="cny-tieu">Tổ yến không trắng tinh, mà ngả màu kem, cam vàng:</h2>
+            <span class="cny-tom">có phải yến hỏng? 🪺 Bảng chỉ tiêu tổ yến sơ chế, trích trong Sổ tay…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -370,7 +411,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1830091139122806.jpg" alt="Nhà yến tối om, vậy mà chim yến bay không đụng tường. Nhờ đâu? 🐦 Theo Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>27/11/2026</span>
-            <h2 class="cny-tieu">Nhà yến tối om, vậy mà chim yến bay không đụng tường. Nhờ đâu? 🐦 Theo Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi…</h2>
+            <h2 class="cny-tieu">Nhà yến tối om, vậy mà chim yến bay không đụng tường.</h2>
+            <span class="cny-tom">Nhờ đâu? 🐦 Theo Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -378,7 +420,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1828856035912983.jpg" alt="Trong nhà yến, chỉ một khe hở nhỏ cũng có thể kẹp chân chim yến! 🪵 Theo sổ tay kỹ thuật, chỗ chim làm tổ phổ biến nhất…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>26/11/2026</span>
-            <h2 class="cny-tieu">Trong nhà yến, chỉ một khe hở nhỏ cũng có thể kẹp chân chim yến! 🪵 Theo sổ tay kỹ thuật, chỗ chim làm tổ phổ biến nhất…</h2>
+            <h2 class="cny-tieu">Trong nhà yến, chỉ một khe hở nhỏ cũng có thể kẹp chân chim yến!</h2>
+            <span class="cny-tom">🪵 Theo sổ tay kỹ thuật, chỗ chim làm tổ phổ biến nhất…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -386,7 +429,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1469351732050446.jpg" alt="🔎 TẠI SAO YẾN THÔ LẠI CÓ NHIỀU MỨC GIÁ KHÁC NHAU? Cùng là yến thô nhưng có loại giá cao, có loại giá mềm hơn. Vậy sự…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>26/11/2026</span>
-            <h2 class="cny-tieu">🔎 TẠI SAO YẾN THÔ LẠI CÓ NHIỀU MỨC GIÁ KHÁC NHAU? Cùng là yến thô nhưng có loại giá cao, có loại giá mềm hơn. Vậy sự…</h2>
+            <h2 class="cny-tieu">🔎 TẠI SAO YẾN THÔ LẠI CÓ NHIỀU MỨC GIÁ KHÁC NHAU?</h2>
+            <span class="cny-tom">Cùng là yến thô nhưng có loại giá cao, có loại giá mềm hơn. Vậy sự…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -394,7 +438,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1828327659299154.jpg" alt="Thợ yến không ngâm tổ yến cả ngày cho mềm. Họ làm cách này! 🪺 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi (2023)…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>26/11/2026</span>
-            <h2 class="cny-tieu">Thợ yến không ngâm tổ yến cả ngày cho mềm. Họ làm cách này! 🪺 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi (2023)…</h2>
+            <h2 class="cny-tieu">Thợ yến không ngâm tổ yến cả ngày cho mềm.</h2>
+            <span class="cny-tom">Họ làm cách này! 🪺 Sổ tay kỹ thuật nuôi chim yến của Cục Chăn nuôi (2023)…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -402,7 +447,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1828671229264797.jpg" alt="Một nhà yến có thể gắn hơn trăm cái loa! 🔊 Theo sổ tay kỹ thuật: mỗi nhà chỉ 1 loa nóc (chùm 4–6 loa nhỏ) gọi chim…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>26/11/2026</span>
-            <h2 class="cny-tieu">Một nhà yến có thể gắn hơn trăm cái loa! 🔊 Theo sổ tay kỹ thuật: mỗi nhà chỉ 1 loa nóc (chùm 4–6 loa nhỏ) gọi chim…</h2>
+            <h2 class="cny-tieu">Một nhà yến có thể gắn hơn trăm cái loa!</h2>
+            <span class="cny-tom">🔊 Theo sổ tay kỹ thuật: mỗi nhà chỉ 1 loa nóc (chùm 4–6 loa nhỏ) gọi chim…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -410,7 +456,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1468402738812012.jpg" alt="🏭 KHÁM PHÁ KHU VỰC SẢN XUẤT YẾN HŨ TẠI LANEST – PHẦN 1 Cùng Lanest khám phá những công đoạn đầu tiên trong quy trình…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>25/11/2026</span>
-            <h2 class="cny-tieu">🏭 KHÁM PHÁ KHU VỰC SẢN XUẤT YẾN HŨ TẠI LANEST – PHẦN 1 Cùng Lanest khám phá những công đoạn đầu tiên trong quy trình…</h2>
+            <h2 class="cny-tieu">🏭 KHÁM PHÁ KHU VỰC SẢN XUẤT YẾN HŨ TẠI LANEST – PHẦN 1</h2>
+            <span class="cny-tom">Cùng Lanest khám phá những công đoạn đầu tiên trong quy trình…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -418,7 +465,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1827053919426528.jpg" alt="Năm 2010, 6 con chim yến bay vào tầng ba một nhà dân ở Dầu Tiếng (Bình Dương). 9 năm sau, cả xã có khoảng 150 hộ xây…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>25/11/2026</span>
-            <h2 class="cny-tieu">Năm 2010, 6 con chim yến bay vào tầng ba một nhà dân ở Dầu Tiếng (Bình Dương). 9 năm sau, cả xã có khoảng 150 hộ xây…</h2>
+            <h2 class="cny-tieu">Năm 2010, 6 con chim yến bay vào tầng ba một nhà dân ở Dầu Tiếng (Bình Dương).</h2>
+            <span class="cny-tom">9 năm sau, cả xã có khoảng 150 hộ xây…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -426,7 +474,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1827402362725017.jpg" alt="Chim yến bay xa cỡ nào để kiếm ăn? 🐦 Chim yến ăn côn trùng, bắt mồi ngay trên không. Theo sổ tay kỹ thuật nuôi chim…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>25/11/2026</span>
-            <h2 class="cny-tieu">Chim yến bay xa cỡ nào để kiếm ăn? 🐦 Chim yến ăn côn trùng, bắt mồi ngay trên không. Theo sổ tay kỹ thuật nuôi chim…</h2>
+            <h2 class="cny-tieu">Chim yến bay xa cỡ nào để kiếm ăn?</h2>
+            <span class="cny-tom">🐦 Chim yến ăn côn trùng, bắt mồi ngay trên không. Theo sổ tay kỹ thuật nuôi chim…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -434,7 +483,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1827582369373683.jpg" alt="Tổ yến vừa gỡ xuống có những gì? 🪺 Tổ yến được chim làm từ nước bọt, gặp không khí thì cứng lại thành sợi. Trong tổ…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>25/11/2026</span>
-            <h2 class="cny-tieu">Tổ yến vừa gỡ xuống có những gì? 🪺 Tổ yến được chim làm từ nước bọt, gặp không khí thì cứng lại thành sợi. Trong tổ…</h2>
+            <h2 class="cny-tieu">Tổ yến vừa gỡ xuống có những gì?</h2>
+            <span class="cny-tom">🪺 Tổ yến được chim làm từ nước bọt, gặp không khí thì cứng lại thành sợi. Trong tổ…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -442,7 +492,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1825805766218010.jpg" alt="Chim đậu thành hàng trên dây điện… không phải chim yến đâu! 🐦 Chân chim yến nhỏ và yếu, không đậu được trên cành cây…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>24/11/2026</span>
-            <h2 class="cny-tieu">Chim đậu thành hàng trên dây điện… không phải chim yến đâu! 🐦 Chân chim yến nhỏ và yếu, không đậu được trên cành cây…</h2>
+            <h2 class="cny-tieu">Chim đậu thành hàng trên dây điện…</h2>
+            <span class="cny-tom">không phải chim yến đâu! 🐦 Chân chim yến nhỏ và yếu, không đậu được trên cành cây…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -450,7 +501,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1826134479518472.jpg" alt="Vào nhà yến gỡ tổ, không phải tổ nào cũng được lấy! 🪺 Một cặp chim yến mất khoảng 30–35 ngày làm tổ, ấp 22–25 ngày…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>24/11/2026</span>
-            <h2 class="cny-tieu">Vào nhà yến gỡ tổ, không phải tổ nào cũng được lấy! 🪺 Một cặp chim yến mất khoảng 30–35 ngày làm tổ, ấp 22–25 ngày…</h2>
+            <h2 class="cny-tieu">Vào nhà yến gỡ tổ, không phải tổ nào cũng được lấy!</h2>
+            <span class="cny-tom">🪺 Một cặp chim yến mất khoảng 30–35 ngày làm tổ, ấp 22–25 ngày…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -458,7 +510,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1826313382833915.jpg" alt="Giữa trưa nắng, bước vào nhà yến là tối như ban đêm! 🌑 Ban ngày ánh sáng trong nhà yến chỉ khoảng 0,01–0,2 lux, càng…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>24/11/2026</span>
-            <h2 class="cny-tieu">Giữa trưa nắng, bước vào nhà yến là tối như ban đêm! 🌑 Ban ngày ánh sáng trong nhà yến chỉ khoảng 0,01–0,2 lux, càng…</h2>
+            <h2 class="cny-tieu">Giữa trưa nắng, bước vào nhà yến là tối như ban đêm!</h2>
+            <span class="cny-tom">🌑 Ban ngày ánh sáng trong nhà yến chỉ khoảng 0,01–0,2 lux, càng…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -466,7 +519,8 @@
           <span class="cny-anh"><img src="fb-82910940916-1825172449614675.jpg" alt="Xây nhà yến gần 1 tỷ, 2 năm sau vẫn vắng chim. Vì sao? 🐦 Theo báo VietNamNet, ở Dầu Tiếng có nhà yến gần 1 tỷ sau…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Chuyện Nghề Yến</span>23/11/2026</span>
-            <h2 class="cny-tieu">Xây nhà yến gần 1 tỷ, 2 năm sau vẫn vắng chim. Vì sao? 🐦 Theo báo VietNamNet, ở Dầu Tiếng có nhà yến gần 1 tỷ sau…</h2>
+            <h2 class="cny-tieu">Xây nhà yến gần 1 tỷ, 2 năm sau vẫn vắng chim.</h2>
+            <span class="cny-tom">Vì sao? 🐦 Theo báo VietNamNet, ở Dầu Tiếng có nhà yến gần 1 tỷ sau…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -474,7 +528,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1463874549264831.jpg" alt="❤️ BA MẸ CẢ ĐỜI LO CHO CON, ĐỪNG QUÊN DÀNH SỰ QUAN TÂM CHO BA MẸ! Càng trưởng thành, ta càng hiểu rằng món quà ý nghĩa…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>21/11/2026</span>
-            <h2 class="cny-tieu">❤️ BA MẸ CẢ ĐỜI LO CHO CON, ĐỪNG QUÊN DÀNH SỰ QUAN TÂM CHO BA MẸ! Càng trưởng thành, ta càng hiểu rằng món quà ý nghĩa…</h2>
+            <h2 class="cny-tieu">❤️ BA MẸ CẢ ĐỜI LO CHO CON, ĐỪNG QUÊN DÀNH SỰ QUAN TÂM CHO BA MẸ!</h2>
+            <span class="cny-tom">Càng trưởng thành, ta càng hiểu rằng món quà ý nghĩa…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -482,7 +537,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1462205182765101.jpg" alt="CHI TIẾT VÀ CỤ THỂ - HƯỚNG DẪN CÁCH GẤP HỘP QUÀ KEM 💝 Thao tác cực kỳ đơn giản, nhớ xem đến cuối video nhé 👇 🏢 CÔNG TY…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>19/11/2026</span>
-            <h2 class="cny-tieu">CHI TIẾT VÀ CỤ THỂ - HƯỚNG DẪN CÁCH GẤP HỘP QUÀ KEM 💝 Thao tác cực kỳ đơn giản, nhớ xem đến cuối video nhé 👇 🏢 CÔNG TY…</h2>
+            <h2 class="cny-tieu">CHI TIẾT VÀ CỤ THỂ - HƯỚNG DẪN CÁCH GẤP HỘP QUÀ KEM 💝</h2>
+            <span class="cny-tom">Thao tác cực kỳ đơn giản, nhớ xem đến cuối video nhé 👇 🏢 CÔNG TY…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -490,7 +546,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1461107716208181.jpg" alt="YẾN TINH CHẾ 100% SỢI – TRỌN VẸN TINH HOA TỪ TỔ YẾN TỰ NHIÊN ✨ Không pha vụn, không độn sợi – mỗi sợi yến đều được…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>18/11/2026</span>
-            <h2 class="cny-tieu">YẾN TINH CHẾ 100% SỢI – TRỌN VẸN TINH HOA TỪ TỔ YẾN TỰ NHIÊN ✨ Không pha vụn, không độn sợi – mỗi sợi yến đều được…</h2>
+            <h2 class="cny-tieu">YẾN TINH CHẾ 100% SỢI – TRỌN VẸN TINH HOA TỪ TỔ YẾN TỰ NHIÊN ✨</h2>
+            <span class="cny-tom">Không pha vụn, không độn sợi – mỗi sợi yến đều được…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -498,7 +555,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1460118759640410.jpg" alt="30 GIÂY GẤP NHANH HỘP QUÀ ĐỎ 💝 Thao tác cực kỳ đơn giản, nhớ xem đến cuối video nhé 👇 🏢 CÔNG TY TNHH YẾN SÀO LANEST 💚…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>17/11/2026</span>
-            <h2 class="cny-tieu">30 GIÂY GẤP NHANH HỘP QUÀ ĐỎ 💝 Thao tác cực kỳ đơn giản, nhớ xem đến cuối video nhé 👇 🏢 CÔNG TY TNHH YẾN SÀO LANEST 💚…</h2>
+            <h2 class="cny-tieu">30 GIÂY GẤP NHANH HỘP QUÀ ĐỎ 💝</h2>
+            <span class="cny-tom">Thao tác cực kỳ đơn giản, nhớ xem đến cuối video nhé 👇 🏢 CÔNG TY TNHH YẾN SÀO LANEST 💚…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -506,7 +564,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1455484866770466.jpg" alt="ĐẠI LÝ NÊN NHẬP NHỮNG VỊ YẾN NÀO ĐỂ BÁN DỊP 20/11? 20/11 là dịp nhiều người tìm kiếm những món quà ý nghĩa để tri ân…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>13/11/2026</span>
-            <h2 class="cny-tieu">ĐẠI LÝ NÊN NHẬP NHỮNG VỊ YẾN NÀO ĐỂ BÁN DỊP 20/11? 20/11 là dịp nhiều người tìm kiếm những món quà ý nghĩa để tri ân…</h2>
+            <h2 class="cny-tieu">ĐẠI LÝ NÊN NHẬP NHỮNG VỊ YẾN NÀO ĐỂ BÁN DỊP 20/11? 20/11</h2>
+            <span class="cny-tom">là dịp nhiều người tìm kiếm những món quà ý nghĩa để tri ân…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -514,7 +573,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1454405503545069.jpg" alt="3 LƯU Ý KHI SỬ DỤNG YẾN SÀO KHÔNG PHẢI AI CŨNG BIẾT 😱 Yến sào là thực phẩm được nhiều người lựa chọn để bổ sung vào chế…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>12/11/2026</span>
-            <h2 class="cny-tieu">3 LƯU Ý KHI SỬ DỤNG YẾN SÀO KHÔNG PHẢI AI CŨNG BIẾT 😱 Yến sào là thực phẩm được nhiều người lựa chọn để bổ sung vào chế…</h2>
+            <h2 class="cny-tieu">3 LƯU Ý KHI SỬ DỤNG YẾN SÀO KHÔNG PHẢI AI CŨNG BIẾT 😱</h2>
+            <span class="cny-tom">Yến sào là thực phẩm được nhiều người lựa chọn để bổ sung vào chế…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -522,7 +582,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1451191210533165.jpg" alt="KHÁCH SỈ Ở XA NHẬP HÀNG LANEST, ĐÓNG GÓI VẬN CHUYỂN CÓ ĐẢM BẢO KHÔNG? 📦 Hiểu được nỗi lo của anh chị khi nhập hàng từ…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>09/11/2026</span>
-            <h2 class="cny-tieu">KHÁCH SỈ Ở XA NHẬP HÀNG LANEST, ĐÓNG GÓI VẬN CHUYỂN CÓ ĐẢM BẢO KHÔNG? 📦 Hiểu được nỗi lo của anh chị khi nhập hàng từ…</h2>
+            <h2 class="cny-tieu">KHÁCH SỈ Ở XA NHẬP HÀNG LANEST, ĐÓNG GÓI VẬN CHUYỂN CÓ ĐẢM BẢO KHÔNG? 📦</h2>
+            <span class="cny-tom">Hiểu được nỗi lo của anh chị khi nhập hàng từ…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -530,7 +591,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1448879494097670.jpg" alt="MUỐN KINH DOANH YẾN SÀO NHƯNG CHƯA CÓ CỬA HÀNG? VẪN CÓ THỂ BẮT ĐẦU CÙNG LANEST! ❤️ Không cần mặt bằng, không cần nhập…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>07/11/2026</span>
-            <h2 class="cny-tieu">MUỐN KINH DOANH YẾN SÀO NHƯNG CHƯA CÓ CỬA HÀNG? VẪN CÓ THỂ BẮT ĐẦU CÙNG LANEST! ❤️ Không cần mặt bằng, không cần nhập…</h2>
+            <h2 class="cny-tieu">MUỐN KINH DOANH YẾN SÀO NHƯNG CHƯA CÓ CỬA HÀNG? VẪN CÓ THỂ BẮT ĐẦU CÙNG LANEST! ❤️</h2>
+            <span class="cny-tom">Không cần mặt bằng, không cần nhập…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -538,7 +600,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1447626954222924.jpg" alt="LANEST HƯỞNG ỨNG NGÀY NHÀ GIÁO VIỆT NAM 20/11 – MUA 1 THÙNG, TẶNG NGAY 6 HŨ YẾN! 🎉 Nhân dịp Ngày Nhà giáo Việt Nam…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>06/11/2026</span>
-            <h2 class="cny-tieu">LANEST HƯỞNG ỨNG NGÀY NHÀ GIÁO VIỆT NAM 20/11 – MUA 1 THÙNG, TẶNG NGAY 6 HŨ YẾN! 🎉 Nhân dịp Ngày Nhà giáo Việt Nam…</h2>
+            <h2 class="cny-tieu">LANEST HƯỞNG ỨNG NGÀY NHÀ GIÁO VIỆT NAM 20/11 – MUA 1 THÙNG, TẶNG NGAY 6 HŨ YẾN! 🎉</h2>
+            <span class="cny-tom">Nhân dịp Ngày Nhà giáo Việt Nam…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -546,7 +609,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1445613227757630.jpg" alt="❤️ BA MẸ CẢ ĐỜI LO CHO CON, ĐỪNG QUÊN DÀNH SỰ QUAN TÂM CHO BA MẸ! Càng trưởng thành, ta càng hiểu rằng món quà ý nghĩa…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>04/11/2026</span>
-            <h2 class="cny-tieu">❤️ BA MẸ CẢ ĐỜI LO CHO CON, ĐỪNG QUÊN DÀNH SỰ QUAN TÂM CHO BA MẸ! Càng trưởng thành, ta càng hiểu rằng món quà ý nghĩa…</h2>
+            <h2 class="cny-tieu">❤️ BA MẸ CẢ ĐỜI LO CHO CON, ĐỪNG QUÊN DÀNH SỰ QUAN TÂM CHO BA MẸ!</h2>
+            <span class="cny-tom">Càng trưởng thành, ta càng hiểu rằng món quà ý nghĩa…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -554,7 +618,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1444633674522252.jpg" alt="💬 GIẢI ĐÁP THẮC MẮC KHÁCH SỈ LANEST | TẬP 04 Đừng chỉ tư vấn cho khách về giá bán, hãy giúp khách hiểu rõ mình đang…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>03/11/2026</span>
-            <h2 class="cny-tieu">💬 GIẢI ĐÁP THẮC MẮC KHÁCH SỈ LANEST | TẬP 04 Đừng chỉ tư vấn cho khách về giá bán, hãy giúp khách hiểu rõ mình đang…</h2>
+            <h2 class="cny-tieu">💬 GIẢI ĐÁP THẮC MẮC KHÁCH SỈ LANEST | TẬP 04</h2>
+            <span class="cny-tom">Đừng chỉ tư vấn cho khách về giá bán, hãy giúp khách hiểu rõ mình đang…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -562,7 +627,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1443649967953956.jpg" alt="💬 GIẢI ĐÁP THẮC MẮC KHÁCH SỈ LANEST | TẬP 03 Muốn kinh doanh yến sào tại quầy thuốc thì nên ưu tiên nhập những hương vị…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>02/11/2026</span>
-            <h2 class="cny-tieu">💬 GIẢI ĐÁP THẮC MẮC KHÁCH SỈ LANEST | TẬP 03 Muốn kinh doanh yến sào tại quầy thuốc thì nên ưu tiên nhập những hương vị…</h2>
+            <h2 class="cny-tieu">💬 GIẢI ĐÁP THẮC MẮC KHÁCH SỈ LANEST | TẬP 03</h2>
+            <span class="cny-tom">Muốn kinh doanh yến sào tại quầy thuốc thì nên ưu tiên nhập những hương vị…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -570,7 +636,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1442715621380724.jpg" alt="📦 132 THÙNG YẾN HŨ – HÀNG ĐÃ VỀ KHO LANEST CAM RANH 🎉 Từ khu sản xuất đến kho Cam Ranh, từng chuyến hàng được vận…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>01/11/2026</span>
-            <h2 class="cny-tieu">📦 132 THÙNG YẾN HŨ – HÀNG ĐÃ VỀ KHO LANEST CAM RANH 🎉 Từ khu sản xuất đến kho Cam Ranh, từng chuyến hàng được vận…</h2>
+            <h2 class="cny-tieu">📦 132 THÙNG YẾN HŨ – HÀNG ĐÃ VỀ KHO LANEST CAM RANH 🎉</h2>
+            <span class="cny-tom">Từ khu sản xuất đến kho Cam Ranh, từng chuyến hàng được vận…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -578,7 +645,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1441645364821083.jpg" alt="💬 GIẢI ĐÁP THẮC MẮC KHÁCH SỈ LANEST | TẬP 02 Muốn bắt đầu kinh doanh yến sào thì cần nhập tối thiểu bao nhiêu hũ? Có…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>31/10/2026</span>
-            <h2 class="cny-tieu">💬 GIẢI ĐÁP THẮC MẮC KHÁCH SỈ LANEST | TẬP 02 Muốn bắt đầu kinh doanh yến sào thì cần nhập tối thiểu bao nhiêu hũ? Có…</h2>
+            <h2 class="cny-tieu">💬 GIẢI ĐÁP THẮC MẮC KHÁCH SỈ LANEST | TẬP 02</h2>
+            <span class="cny-tom">Muốn bắt đầu kinh doanh yến sào thì cần nhập tối thiểu bao nhiêu hũ? Có…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -586,7 +654,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1440685964917023.jpg" alt="💬 GIẢI ĐÁP THẮC MẮC KHÁCH SỈ LANEST | TẬP 01 Tem hạt sen của Lanest có màu vàng nhạt hay vàng đậm pha nâu? Đây chắc hẳn…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>30/10/2026</span>
-            <h2 class="cny-tieu">💬 GIẢI ĐÁP THẮC MẮC KHÁCH SỈ LANEST | TẬP 01 Tem hạt sen của Lanest có màu vàng nhạt hay vàng đậm pha nâu? Đây chắc hẳn…</h2>
+            <h2 class="cny-tieu">💬 GIẢI ĐÁP THẮC MẮC KHÁCH SỈ LANEST | TẬP 01</h2>
+            <span class="cny-tom">Tem hạt sen của Lanest có màu vàng nhạt hay vàng đậm pha nâu? Đây chắc hẳn…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -594,7 +663,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1439685898350363.jpg" alt="🎁 QUÀ TẶNG NGƯỜI LỚN TUỔI – CHỌN 6 HŨ YẾN CHƯNG SẴN LANEST Chọn quà cho ông bà, cha mẹ đôi khi chẳng cần cầu kỳ, chỉ…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>29/10/2026</span>
-            <h2 class="cny-tieu">🎁 QUÀ TẶNG NGƯỜI LỚN TUỔI – CHỌN 6 HŨ YẾN CHƯNG SẴN LANEST Chọn quà cho ông bà, cha mẹ đôi khi chẳng cần cầu kỳ, chỉ…</h2>
+            <h2 class="cny-tieu">🎁 QUÀ TẶNG NGƯỜI LỚN TUỔI – CHỌN 6 HŨ YẾN CHƯNG SẴN LANEST</h2>
+            <span class="cny-tom">Chọn quà cho ông bà, cha mẹ đôi khi chẳng cần cầu kỳ, chỉ…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -602,7 +672,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1438718405113779.jpg" alt="YẾN CHƯNG ĐẶC SỆT – CHỈ TỪ 50K/HŨ, MUA 10 TẶNG 1! 🤩 Thèm yến ngon, nhiều vị mà giá vẫn cực yêu? Có ngay đây rồi! 💗 Yến…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>28/10/2026</span>
-            <h2 class="cny-tieu">YẾN CHƯNG ĐẶC SỆT – CHỈ TỪ 50K/HŨ, MUA 10 TẶNG 1! 🤩 Thèm yến ngon, nhiều vị mà giá vẫn cực yêu? Có ngay đây rồi! 💗 Yến…</h2>
+            <h2 class="cny-tieu">YẾN CHƯNG ĐẶC SỆT – CHỈ TỪ 50K/HŨ, MUA 10 TẶNG 1! 🤩</h2>
+            <span class="cny-tom">Thèm yến ngon, nhiều vị mà giá vẫn cực yêu? Có ngay đây rồi! 💗 Yến…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -610,7 +681,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1437763191875967.jpg" alt="💚 RA MẮT NHÀ NGƯỜI YÊU – GHI ĐIỂM TỪ MÓN QUÀ ĐẦU TIÊN! Lần đầu đến nhà người yêu, chọn quà sao cho vừa tinh tế, vừa thể…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>27/10/2026</span>
-            <h2 class="cny-tieu">💚 RA MẮT NHÀ NGƯỜI YÊU – GHI ĐIỂM TỪ MÓN QUÀ ĐẦU TIÊN! Lần đầu đến nhà người yêu, chọn quà sao cho vừa tinh tế, vừa thể…</h2>
+            <h2 class="cny-tieu">💚 RA MẮT NHÀ NGƯỜI YÊU – GHI ĐIỂM TỪ MÓN QUÀ ĐẦU TIÊN!</h2>
+            <span class="cny-tom">Lần đầu đến nhà người yêu, chọn quà sao cho vừa tinh tế, vừa thể…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -618,7 +690,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1436787335306886.jpg" alt="Chỉ cần khách nhắn 1 tin là bên em sẵn sàng phục vụ liền hehe 😗 📩 Nhắn tin cho Lanest để được tư vấn chi tiết từng vị…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>26/10/2026</span>
-            <h2 class="cny-tieu">Chỉ cần khách nhắn 1 tin là bên em sẵn sàng phục vụ liền hehe 😗 📩 Nhắn tin cho Lanest để được tư vấn chi tiết từng vị…</h2>
+            <h2 class="cny-tieu">Chỉ cần khách nhắn 1 tin là bên em sẵn sàng phục vụ liền hehe 😗 📩 Nhắn tin cho…</h2>
+            <span class="cny-tom">Lanest để được tư vấn chi tiết từng vị…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -626,7 +699,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1435864808732472.jpg" alt="Để team kinh doanh set up tủ và cái kết 🤭 Mời mọi người chấm điểm giúp team với nhaaa 🫶 📩 Nhắn tin cho Lanest để được…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>25/10/2026</span>
-            <h2 class="cny-tieu">Để team kinh doanh set up tủ và cái kết 🤭 Mời mọi người chấm điểm giúp team với nhaaa 🫶 📩 Nhắn tin cho Lanest để được…</h2>
+            <h2 class="cny-tieu">Để team kinh doanh set up tủ và cái kết 🤭 Mời mọi người chấm điểm giúp team với…</h2>
+            <span class="cny-tom">nhaaa 🫶 📩 Nhắn tin cho Lanest để được…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -634,7 +708,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1435314708787482.jpg" alt="Thành quả sau 1 tiếng set up của team kinh doanh Lanest 😆 Đón xem video sau để biết thêm thông tin chi tiết hehe 📩 Nhắn…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>24/10/2026</span>
-            <h2 class="cny-tieu">Thành quả sau 1 tiếng set up của team kinh doanh Lanest 😆 Đón xem video sau để biết thêm thông tin chi tiết hehe 📩 Nhắn…</h2>
+            <h2 class="cny-tieu">Thành quả sau 1 tiếng set up của team kinh doanh Lanest 😆 Đón xem video sau để biết…</h2>
+            <span class="cny-tom">thêm thông tin chi tiết hehe 📩 Nhắn…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -642,7 +717,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1434901552162131.jpg" alt="30 giây tóm tắt quy trình nhặt sợi yến tại Lanest 🕊️ 📩 Nhắn tin cho Lanest để được tư vấn chi tiết từng vị nhé! 🏢 CÔNG…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>24/10/2026</span>
-            <h2 class="cny-tieu">30 giây tóm tắt quy trình nhặt sợi yến tại Lanest 🕊️ 📩 Nhắn tin cho Lanest để được tư vấn chi tiết từng vị nhé! 🏢 CÔNG…</h2>
+            <h2 class="cny-tieu">30 giây tóm tắt quy trình nhặt sợi yến tại Lanest 🕊️ 📩 Nhắn tin cho Lanest để được…</h2>
+            <span class="cny-tom">tư vấn chi tiết từng vị nhé! 🏢 CÔNG…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -650,7 +726,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1434399638878989.jpg" alt="Thượng đỉnh, thượng hạng, 5 sao ⭐⭐⭐⭐⭐ 📩 Nhắn tin cho Lanest để được tư vấn chi tiết từng vị nhé! 🏢 CÔNG TY TNHH YẾN SÀO…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>23/10/2026</span>
-            <h2 class="cny-tieu">Thượng đỉnh, thượng hạng, 5 sao ⭐⭐⭐⭐⭐ 📩 Nhắn tin cho Lanest để được tư vấn chi tiết từng vị nhé! 🏢 CÔNG TY TNHH YẾN SÀO…</h2>
+            <h2 class="cny-tieu">Thượng đỉnh, thượng hạng, 5 sao ⭐⭐⭐⭐⭐ 📩 Nhắn tin cho Lanest để được tư vấn chi tiết…</h2>
+            <span class="cny-tom">từng vị nhé! 🏢 CÔNG TY TNHH YẾN SÀO…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -658,7 +735,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1433982565587363.jpg" alt="Dân văn phòng người ta đang làm deadline, còn mình đang làm… 10 hũ yến gừng nóng hổi cho khách 😂🫚 Đang ngồi làm việc mà…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>23/10/2026</span>
-            <h2 class="cny-tieu">Dân văn phòng người ta đang làm deadline, còn mình đang làm… 10 hũ yến gừng nóng hổi cho khách 😂🫚 Đang ngồi làm việc mà…</h2>
+            <h2 class="cny-tieu">Dân văn phòng người ta đang làm deadline, còn mình đang làm…</h2>
+            <span class="cny-tom">10 hũ yến gừng nóng hổi cho khách 😂🫚 Đang ngồi làm việc mà…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -666,7 +744,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1433043239014629.jpg" alt="✨ UNBOX 3 VỊ YẾN TƯƠI BEST SELLER TẠILANEST Bạn đã thử đủ 3 vị yến tươi được yêu thích nhất nhà Lanest chưa? 💛 🍄 Đông…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>22/10/2026</span>
-            <h2 class="cny-tieu">✨ UNBOX 3 VỊ YẾN TƯƠI BEST SELLER TẠILANEST Bạn đã thử đủ 3 vị yến tươi được yêu thích nhất nhà Lanest chưa? 💛 🍄 Đông…</h2>
+            <h2 class="cny-tieu">✨ UNBOX 3 VỊ YẾN TƯƠI BEST SELLER TẠILANEST</h2>
+            <span class="cny-tom">Bạn đã thử đủ 3 vị yến tươi được yêu thích nhất nhà Lanest chưa? 💛 🍄 Đông…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -674,7 +753,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1432116829107270.jpg" alt="💚 YẾN CHƯNG – BỔ DƯỠNG CHO BÉ MÙA DỊCH BỆNH Mùa giao mùa, thời tiết thay đổi khiến ba mẹ càng quan tâm hơn đến chế độ…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>21/10/2026</span>
-            <h2 class="cny-tieu">💚 YẾN CHƯNG – BỔ DƯỠNG CHO BÉ MÙA DỊCH BỆNH Mùa giao mùa, thời tiết thay đổi khiến ba mẹ càng quan tâm hơn đến chế độ…</h2>
+            <h2 class="cny-tieu">💚 YẾN CHƯNG – BỔ DƯỠNG CHO BÉ MÙA DỊCH BỆNH</h2>
+            <span class="cny-tom">Mùa giao mùa, thời tiết thay đổi khiến ba mẹ càng quan tâm hơn đến chế độ…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
@@ -682,7 +762,8 @@
           <span class="cny-anh"><img src="fb-38144391807-1431219859196967.jpg" alt="🌷 20/10 – LANEST GỬI QUÀ, TRAO YÊU THƯƠNG 💚 Nhân ngày Phụ nữ Việt Nam 20/10, Lanest đã chuẩn bị hơn 20 món quà đặc biệt…" loading="lazy"></span>
           <span class="cny-noi">
             <span class="cny-dau"><span class="cny-nhan">Yến Sào Lanest</span>20/10/2026</span>
-            <h2 class="cny-tieu">🌷 20/10 – LANEST GỬI QUÀ, TRAO YÊU THƯƠNG 💚 Nhân ngày Phụ nữ Việt Nam 20/10, Lanest đã chuẩn bị hơn 20 món quà đặc biệt…</h2>
+            <h2 class="cny-tieu">🌷 20/10 – LANEST GỬI QUÀ, TRAO YÊU THƯƠNG 💚</h2>
+            <span class="cny-tom">Nhân ngày Phụ nữ Việt Nam 20/10, Lanest đã chuẩn bị hơn 20 món quà đặc biệt…</span>
             <span class="cny-xem">Xem tr&#234;n Facebook &#8599;</span>
           </span>
         </a>
