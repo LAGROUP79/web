@@ -930,6 +930,27 @@
   }
 
   /* ============ TESTIMONIALS ============ */
+  /* danh gia tren fanpage */
+  .dgf-luoi{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .dgf-the{background:var(--surface);border:1px solid var(--line-soft);padding:24px 26px;display:flex;flex-direction:column;gap:14px;}
+  .dgf-the p{flex:1;font-size:15px;line-height:1.7;font-weight:300;color:var(--ink);}
+  .dgf-the strong{display:block;font-size:14px;font-weight:600;color:var(--ink);}
+  .dgf-the span{font-size:12px;color:var(--ink-faint);font-weight:300;}
+  .dgf-xem{text-align:center;margin-top:26px;}
+  @media (max-width:900px){ .dgf-luoi{grid-template-columns:1fr;gap:14px;} .dgf-the{padding:20px 22px;} }
+  /* anh chup tin nhan that cua khach */
+  .tnk-dau{margin:56px 0 24px;text-align:center;}
+  .tnk-dau h3{font-size:clamp(23px,2.8vw,30px);margin-bottom:6px;}
+  .tnk-dau p{font-size:14px;color:var(--ink-soft);font-weight:300;}
+  .tnk-luoi{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+  .tnk-the{display:block;padding:0;margin:0;background:none;border:0;cursor:zoom-in;font-family:inherit;text-align:center;}
+  .tnk-the img{width:100%;height:auto;aspect-ratio:4/5;display:block;border:1px solid var(--line-soft);transition:box-shadow .25s ease,transform .25s ease;}
+  .tnk-the:hover img{box-shadow:var(--shadow-md);transform:translateY(-3px);}
+  .tnk-the span{display:block;margin-top:12px;font-size:13.5px;color:var(--ink-soft);}
+  @media (max-width:900px){
+    .tnk-luoi{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:10px;}
+    .tnk-the{flex:0 0 82%;max-width:420px;scroll-snap-align:center;}
+  }
   .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
   @media (max-width:900px){ .testi-grid{grid-template-columns:1fr;} }
   .testi-card{
@@ -4973,6 +4994,28 @@
         </div>
       </div>
     </div>
+    <div class="tnk-dau">
+      <h3>Đánh giá trên fanpage</h3>
+      <p>Khách viết công khai trên trang Facebook Yến Sào Lanest, giữ nguyên lời.</p>
+    </div>
+    <div class="dgf-luoi">
+      <div class="dgf-the"><p>yến ngon..chất lượng..mẫu mã đẹp..giá cả hợp lý..</p><div><strong>Kim Thị</strong><span>Đề xuất trên Facebook · 15/05/2026</span></div></div>
+      <div class="dgf-the"><p>Chất lượng dịch vụ và sản phẩm không phải bàn</p><div><strong>Quách Quốc Vinh</strong><span>Đề xuất trên Facebook · 15/05/2026</span></div></div>
+      <div class="dgf-the"><p>shop làm ăn uy tín nhân viên tư vấn nhiệt tình ..hàng chất lượng..sẽ còn ủng hộ shop..</p><div><strong>Prince RuBy</strong><span>Đề xuất trên Facebook · 23/08/2025</span></div></div>
+      <div class="dgf-the"><p>Giao hàng nhanh, thái độ phục vụ tốt</p><div><strong>Mỹ Trần</strong><span>Đề xuất trên Facebook · 08/09/2020</span></div></div>
+      <div class="dgf-the"><p>Yến thật 100%, dai, nở, sẽ ủng hộ dài dài ạ!</p><div><strong>Hải Nam</strong><span>Đề xuất trên Facebook · 03/03/2020</span></div></div>
+      <div class="dgf-the"><p>Yến ngon lắm. Cảm on shop</p><div><strong>Hoàng Xuân</strong><span>Đề xuất trên Facebook · 14/03/2019</span></div></div>
+    </div>
+    <div class="dgf-xem"><a class="btn btn-outline" href="https://www.facebook.com/yensaolanest79/reviews" target="_blank" rel="noopener">Xem tất cả đánh giá trên Facebook</a></div>
+    <div class="tnk-dau">
+      <h3>Tin nhắn thật khách gửi về</h3>
+      <p>Ảnh chụp tin nhắn, đã ẩn tên người gửi. Bấm vào ảnh để xem lớn.</p>
+    </div>
+    <div class="tnk-luoi">
+        <button class="tnk-the" type="button"><img src="feedback-yen-hu-lanest-1225.jpg" alt="Tin nhắn khách khen yến hũ Lanest: uống đặc, mẫu mã đẹp, uống ngon" width="1080" height="1350" loading="lazy"><span>Về yến hũ</span></button>
+        <button class="tnk-the" type="button"><img src="feedback-yen-chung-no-1225.jpg" alt="Khách tự chưng yến vụn và yến chân Lanest, nhắn lại là yến nở nhiều" width="1080" height="1350" loading="lazy"><span>Về yến khách tự chưng</span></button>
+        <button class="tnk-the" type="button"><img src="feedback-nguoi-ban-1225.jpg" alt="Đại lý, điểm bán nhắn về cho Lanest: khách khen, khách mua lại" width="1080" height="1350" loading="lazy"><span>Từ đại lý, điểm bán</span></button>
+    </div>
   </div>
 </section>
 
@@ -5471,6 +5514,16 @@
       else if (e.key === 'ArrowLeft')  { vt--; hienTo(); }
       else if (e.key === 'ArrowRight') { vt++; hienTo(); }
     });
+
+    /* anh tin nhan khach: dung chung khung xem to */
+    var tn = document.querySelectorAll('.tnk-the'), dsTn = [];
+    for (var q = 0; q < tn.length; q++) {
+      (function (nutTn, chiSoTn) {
+        var a = nutTn.querySelector('img');
+        dsTn.push({ src: a.getAttribute('src'), alt: a.alt });
+        nutTn.onclick = function () { moTo(dsTn, chiSoTn); };
+      })(tn[q], q);
+    }
 
     var o = document.querySelectorAll('.sp-photo');
     for (var k = 0; k < o.length; k++) {
