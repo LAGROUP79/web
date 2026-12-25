@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="vi" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phụ Kiện Quà Tết Yến Sào Lanest</title>
+<meta name="description" content="Hộp quà, túi xách và giỏ Tết đi kèm yến hũ Lanest. Hộp đỏ, hộp kem, hộp xanh, hộp phú quý, hộp cao cấp có khay 6 hũ và khay 10 hũ. Giá ghi sẵn từng loại.">
+<link rel="canonical" href="https://lanest.com.vn/phu-kien-qua-tet.html">
+<meta property="og:title" content="Phụ kiện quà Tết đi kèm yến Lanest: hộp, túi, giỏ quà">
+<meta property="og:description" content="Chọn mẫu hộp, chọn khay 6 hũ hoặc 10 hũ. Giá ghi sẵn từng loại, từ 1.500đ.">
+<meta property="og:image" content="https://lanest.com.vn/pk-hop-cao-cap-1.jpg">
+<link rel="icon" href="logo-header.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="landing-chung.css">
+<link rel="stylesheet" href="landing-hieu-ung.css">
+<style>
+/* Trang phu kien, tong do Tet (tien to pk-). File sinh tu web-lanest-cong-cu/lam-trang-phu-kien.py, sua o mau-phu-kien.html. */
+:root[data-theme="light"]{
+  --bg:#FFF6E9;--surface:#FFFDF8;--ink:#3A0C0C;--ink-soft:#6E4238;--ink-faint:#8F6A5C;
+  --line:#F0D9BC;--line-soft:#F7E8D2;--gold:#9A6412;--gold-bright:#F2CC7A;--gold-pale:#FBE9C6;
+  --forest:#8E0C14;--forest-2:#A8121B;--forest-ink:#FFF1D8;--forest-ink-soft:#F6CFB4;--ruby:#A8121B;
+}
+html{scroll-padding-top:124px}
+.top-chon{display:none;text-decoration:none;font-size:14px;font-weight:600;color:#fff;background:var(--ruby);border-radius:999px;padding:9px 16px;white-space:nowrap}
+@media(min-width:860px){.co-hang .top-chon{display:inline-block}}
+.top .phai{display:flex;align-items:center;gap:14px}
+
+/* dau trang: anh hop tan vao nen do */
+.hero{background:linear-gradient(180deg,#7C0A11,#9B0F18 60%,#8E0C14);padding:0}
+.hero .wrap{display:block;position:relative;z-index:2;padding-top:44px;padding-bottom:0}
+.hero h1.tieu-de{font-size:clamp(46px,7.6vw,88px)}
+.hero h1.tieu-de .vang{background-image:linear-gradient(100deg,#E2A93F 0%,#FFF0C2 35%,#F2CC7A 55%,#FFF6DC 75%,#E2A93F 100%);padding-bottom:.14em}
+.hero p.phu-de{max-width:520px}
+.pk-nen{position:relative;z-index:1;margin-top:-10px;height:74vw;max-height:520px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 26%);mask-image:linear-gradient(180deg,transparent,#000 26%)}
+.pk-nen img{width:100%;height:100%;object-fit:cover;object-position:50% 74%}
+@media(min-width:860px){
+  .hero{min-height:620px;display:flex;align-items:center}
+  .hero .wrap{width:100%;padding-top:50px;padding-bottom:60px}
+  .hero .wrap>div{max-width:52%}
+  .pk-nen{position:absolute;right:0;top:0;bottom:0;width:56%;height:auto;max-height:none;margin:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 38%);mask-image:linear-gradient(90deg,transparent,#000 38%)}
+}
+.hero .btn-gold,.pk-do .btn-gold,.dock .btn-gold{background:#F2CC7A;color:#5A0A0E}
+.hero .btn-gold:hover,.pk-do .btn-gold:hover{background:#FFE2A3}
+
+/* thanh nhom */
+.pk-muc{position:sticky;top:60px;z-index:15;background:#7C0A11}
+.pk-muc .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.pk-muc .wrap::-webkit-scrollbar{display:none}
+.pk-muc a{flex:none;text-decoration:none;font-size:14px;font-weight:600;color:#FFF1D8;border:1px solid rgba(242,204,122,.45);border-radius:999px;padding:7px 15px}
+.pk-muc a:hover{background:#F2CC7A;color:#5A0A0E}
+
+/* khu nen do */
+.pk-do{background:#8E0C14;color:var(--forest-ink)}
+.pk-do .center h2{color:#FFF1D8}
+.pk-do .center .lead{color:var(--forest-ink-soft)}
+.pk-do .eyebrow{color:#F2CC7A}
+.pk-dam{background:#7C0A11}
+
+/* the san pham */
+.pk-luoi{display:grid;gap:20px;margin-top:28px}
+@media(min-width:640px){.pk-luoi{grid-template-columns:repeat(6,1fr)}.pk-luoi>*{grid-column:span 3}}
+@media(min-width:980px){.pk-luoi>*{grid-column:span 2}.pk-luoi.nam>:nth-child(-n+2){grid-column:span 3}.pk-luoi.hai>*{grid-column:span 3}}
+.pk-the{background:var(--surface);color:var(--ink);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
+.pk-do .pk-the{border-color:rgba(242,204,122,.5)}
+.pk-anh{position:relative;display:block;width:100%;padding:0;border:0;background:#7C0A11;cursor:zoom-in;font:inherit}
+.pk-the .pk-anh img{width:100%;aspect-ratio:1;object-fit:cover}
+@media(min-width:980px){.nam .pk-the:nth-child(-n+2) .pk-anh img,.hai .pk-anh img{aspect-ratio:5/4}}
+.pk-nhan{position:absolute;left:14px;top:14px;background:#F2CC7A;color:#5A0A0E;font-size:12px;font-weight:700;border-radius:999px;padding:4px 12px}
+.pk-nho{display:flex;gap:7px;padding:12px 18px 0}
+.pk-nho:empty{display:none}
+.pk-nho button{width:50px;height:50px;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;cursor:pointer;background:none;opacity:.7}
+.pk-nho button[aria-pressed=true]{border-color:var(--ruby);opacity:1}
+.pk-nho img{width:100%;height:100%;object-fit:cover}
+.pk-than{padding:14px 18px 20px;display:flex;flex-direction:column;flex:1;gap:8px}
+.pk-than h3{font-size:28px}
+.pk-than p{color:var(--ink-soft);font-size:15px}
+.pk-than p.pk-gia{color:var(--ruby);font-size:28px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.pk-gia small{font-size:14px;font-weight:500;color:var(--ink-faint);letter-spacing:0}
+.pk-khay{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
+.pk-khay button{font:inherit;font-size:15px;font-weight:600;min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink-soft);cursor:pointer}
+.pk-khay button[aria-pressed=true]{border-color:var(--ruby);background:#FDE7DC;color:var(--ruby)}
+.pk-mua{display:flex;gap:8px}
+.pk-the .pk-mua{margin-top:auto;padding-top:8px}
+.pk-mua input{width:74px;font:inherit;font-size:16px;text-align:center;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.pk-the .pk-them{flex:1;min-height:46px;padding:0 12px;background:var(--ruby);color:#fff}
+.pk-the .pk-them:hover{background:#7C0A11}
+
+/* hop 1 hu */
+.pk-luoi-vi{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px}
+@media(min-width:700px){.pk-luoi-vi{grid-template-columns:repeat(3,1fr);gap:16px}}
+@media(min-width:980px){.pk-luoi-vi{grid-template-columns:repeat(5,1fr)}}
+.pk-vi{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.pk-vi img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.pk-vi>div{padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px;flex:1;justify-content:space-between}
+.pk-vi b{font-size:15px;line-height:1.3}
+.pk-vi .pk-mua{gap:6px}
+.pk-vi input{width:56px;border-radius:9px;font-size:16px}
+.pk-vi .pk-them,.pk-gio .pk-them{flex:1;font:inherit;font-size:14px;font-weight:600;min-height:40px;border:0;border-radius:9px;background:var(--ruby);color:#fff;cursor:pointer}
+.pk-gia-chung{display:inline-block;margin-top:14px;font-size:30px;font-weight:700;color:var(--ruby);letter-spacing:-.02em}
+.pk-gia-chung small{font-size:15px;font-weight:500;color:var(--ink-faint);letter-spacing:0}
+
+/* gio tet */
+.pk-luoi-gio{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:28px}
+@media(min-width:860px){.pk-luoi-gio{grid-template-columns:repeat(4,1fr);gap:18px}}
+.pk-gio{background:#7C0A11;border:1px solid rgba(242,204,122,.45);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.pk-gio img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.pk-gio>div{padding:12px;display:flex;flex-direction:column;gap:10px;flex:1;justify-content:space-between}
+.pk-gio b{font-size:15px;line-height:1.35;color:#FFF1D8}
+.pk-gio .pk-them{flex:none;background:#F2CC7A;color:#5A0A0E}
+
+/* bang gia */
+.pk-bang{width:100%;border-collapse:separate;border-spacing:0;margin-top:26px;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.pk-bang th{background:var(--ruby);color:#FFF1D8;text-align:left;font-size:14px;padding:12px 14px}
+.pk-bang td{padding:12px 14px;border-top:1px solid var(--line);font-size:15px}
+.pk-bang td:last-child,.pk-bang th:last-child{text-align:right;white-space:nowrap}
+.pk-bang td:last-child{font-weight:700;color:var(--ruby);font-variant-numeric:tabular-nums}
+.pk-bang small{font-weight:400;color:var(--ink-faint)}
+.pk-bang a{font-weight:600;text-decoration:none}
+.pk-bang a:hover{text-decoration:underline}
+
+/* gio hang trong form */
+.pk-gio-hang{border:1.5px dashed #D9A94A;background:var(--gold-pale);border-radius:14px;padding:14px 16px;margin-bottom:6px}
+.pk-gio-hang ul{list-style:none}
+.pk-gio-hang li{display:grid;grid-template-columns:1fr 66px auto 32px;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid rgba(154,100,18,.25);font-size:15px}
+.pk-gio-hang li input{width:66px;padding:6px;text-align:center;border-radius:8px}
+.pk-gio-hang li button{border:0;background:none;font-size:22px;line-height:1;color:var(--ruby);cursor:pointer;height:32px}
+.pk-gio-hang .tien{font-weight:600;font-variant-numeric:tabular-nums;text-align:right;min-width:84px}
+.pk-gio-hang .tong{display:flex;justify-content:space-between;font-weight:700;padding-top:10px}
+.pk-gio-hang .tong b{color:var(--ruby);font-size:20px;text-align:right}
+@media(max-width:560px){
+  .pk-gio-hang li{grid-template-columns:66px 1fr 32px}.pk-gio-hang li>span:first-child{grid-column:1/-1;font-weight:600}
+  .pk-gio-hang .tong{flex-direction:column}.pk-gio-hang .tong b{text-align:left}
+}
+.form-box .btn-gold{background:var(--ruby);color:#fff}
+.dock .btn-gold{background:var(--ruby);color:#fff}
+
+/* xem anh lon */
+.pk-xem{position:fixed;inset:0;z-index:2147483000;background:rgba(40,3,5,.95);display:none;align-items:center;justify-content:center}
+.pk-xem.mo{display:flex}
+.pk-xem img{max-width:94vw;max-height:84vh;object-fit:contain;border-radius:10px}
+.pk-xem button{position:absolute;background:rgba(255,241,216,.16);color:#fff;border:0;width:48px;height:48px;border-radius:50%;font-size:26px;cursor:pointer}
+.pk-xem .dong{top:14px;right:14px}.pk-xem .lui{left:10px;top:calc(50% - 24px)}.pk-xem .toi{right:10px;top:calc(50% - 24px)}
+.pk-xem p{position:absolute;bottom:16px;left:16px;right:16px;text-align:center;color:#FFE9C9;font-size:15px}
+:focus-visible{outline:3px solid #F2CC7A;outline-offset:2px}
+</style>
+</head>
+<body data-trang="phu-kien-qua-tet">
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="logo-header.jpg" alt="Logo Yến Sào Lanest"><b>Yến Sào Lanest</b></a>
+  <div class="phai"><a class="top-chon" href="#dang-ky"></a><a class="top-tel" href="tel:02586278627">☎ 025.8627.8627</a></div>
+</div></header>
+
+<section class="hero">
+  <div class="wrap"><div>
+    <h1 class="tieu-de"><span class="dong">Khoác áo Tết</span><span class="dong"><span class="vang">cho quà yến</span></span></h1>
+    <p class="phu-de">Hộp quà, túi xách và giỏ Tết đi kèm yến Lanest. Anh chị chọn mẫu, chọn khay 6 hũ hoặc 10 hũ, giá ghi sẵn từng loại.</p>
+    <div class="btn-row"><a class="btn btn-gold" href="#hop-qua">Xem các mẫu hộp</a><a class="btn btn-line" href="#bang-gia">Xem bảng giá</a></div>
+  </div></div>
+  <div class="pk-nen"><img src="pk-hop-cao-cap-1.jpg" alt="Hộp Cao Cấp Lanest màu đỏ lòng vàng, khay 10 hũ yến, trên nền đỏ và cành mai" fetchpriority="high"></div>
+</section>
+
+<nav class="pk-muc" aria-label="Các nhóm phụ kiện"><div class="wrap">
+  <a href="#hop-qua">Hộp quà 6 và 10 hũ</a><a href="#hop-6-hu">Hộp 6 hũ giá nhẹ</a><a href="#hop-1-hu">Hộp 1 hũ</a><a href="#tui">Túi xách</a><a href="#gio-tet">Giỏ quà Tết</a><a href="#bang-gia">Bảng giá</a>
+</div></nav>
+
+<section class="pk-do" id="hop-qua"><div class="wrap">
+  <div class="center">
+    <h2>Hộp quà, chọn khay 6 hoặc 10 hũ</h2>
+    <p class="lead">Năm mẫu, mẫu nào cũng có đủ hai loại khay. Giá là giá hộp, chưa gồm yến hũ.</p>
+  </div>
+  <div class="pk-luoi nam">
+    <article class="pk-the" id="hop-cao-cap" data-ten="Hộp Cao Cấp" data-gia="50000" data-dv="hộp" data-anh="pk-hop-cao-cap-1.jpg~78|pk-hop-cao-cap-2.jpg~78">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Hộp Cao Cấp"><img src="pk-hop-cao-cap-1.jpg" alt="Hộp Cao Cấp Lanest, khay 10 hũ" style="object-position:50% 78%" loading="lazy"><span class="pk-nhan">Sang nhất</span></button>
+      <div class="pk-nho"></div>
+      <div class="pk-than">
+        <h3>Hộp Cao Cấp</h3>
+        <p class="pk-gia">50.000đ<small>/hộp</small></p>
+        <p>Hộp cứng đỏ mở nắp, lòng vàng ánh kim, mỗi hũ nằm gọn trong một ô.</p>
+        <div class="pk-khay" role="group" aria-label="Chọn khay Hộp Cao Cấp"><button type="button" data-khay="6" aria-pressed="false">Khay 6 hũ</button><button type="button" data-khay="10" aria-pressed="true">Khay 10 hũ</button></div>
+        <div class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng Hộp Cao Cấp"><button class="btn btn-gold pk-them" type="button">Chọn mẫu này</button></div>
+      </div>
+    </article>
+    <article class="pk-the" id="hop-kem" data-ten="Set Hộp Kem" data-gia="25000" data-dv="bộ" data-anh="pk-hop-kem-1.jpg~85|pk-hop-kem-2.jpg~85">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Set Hộp Kem"><img src="pk-hop-kem-1.jpg" alt="Set Hộp Kem Lanest, mặt trước" style="object-position:50% 85%" loading="lazy"><span class="pk-nhan">Trang nhã</span></button>
+      <div class="pk-nho"></div>
+      <div class="pk-than">
+        <h3>Set Hộp Kem</h3>
+        <p class="pk-gia">25.000đ<small>/bộ</small></p>
+        <p>Nền kem hoa sen xanh, cửa sổ nhìn thấy hũ yến, quai nơ xanh. Mặt sau in sẵn lời cảm ơn.</p>
+        <div class="pk-khay" role="group" aria-label="Chọn khay Set Hộp Kem"><button type="button" data-khay="6" aria-pressed="true">Khay 6 hũ</button><button type="button" data-khay="10" aria-pressed="false">Khay 10 hũ</button></div>
+        <div class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng Set Hộp Kem"><button class="btn btn-gold pk-them" type="button">Chọn mẫu này</button></div>
+      </div>
+    </article>
+    <article class="pk-the" id="hop-phu-quy" data-ten="Hộp Đỏ Phú Quý" data-gia="24000" data-dv="hộp" data-anh="pk-hop-phu-quy-1.jpg~100|pk-hop-phu-quy-2.jpg~100">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Hộp Đỏ Phú Quý"><img src="pk-hop-phu-quy-1.jpg" alt="Hộp Đỏ Phú Quý Lanest, mặt trước" style="object-position:50% 100%" loading="lazy"><span class="pk-nhan">Mẫu Phú Quý</span></button>
+      <div class="pk-nho"></div>
+      <div class="pk-than">
+        <h3>Hộp Đỏ Phú Quý</h3>
+        <p class="pk-gia">24.000đ<small>/hộp</small></p>
+        <p>Đỏ đậm viền vàng, họa tiết núi và sóng biển, cửa sổ lớn khoe hũ yến.</p>
+        <div class="pk-khay" role="group" aria-label="Chọn khay Hộp Đỏ Phú Quý"><button type="button" data-khay="6" aria-pressed="true">Khay 6 hũ</button><button type="button" data-khay="10" aria-pressed="false">Khay 10 hũ</button></div>
+        <div class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng Hộp Đỏ Phú Quý"><button class="btn btn-gold pk-them" type="button">Chọn mẫu này</button></div>
+      </div>
+    </article>
+    <article class="pk-the" id="hop-do" data-ten="Hộp Đỏ" data-gia="20000" data-dv="hộp" data-anh="pk-hop-do-1.jpg~88|pk-hop-do-2.jpg~88">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Hộp Đỏ"><img src="pk-hop-do-1.jpg" alt="Hộp Đỏ Lanest, mặt trước" style="object-position:50% 88%" loading="lazy"><span class="pk-nhan">Đỏ hoa sen</span></button>
+      <div class="pk-nho"></div>
+      <div class="pk-than">
+        <h3>Hộp Đỏ</h3>
+        <p class="pk-gia">20.000đ<small>/hộp</small></p>
+        <p>Đỏ tươi, hoa sen và chim yến ép vàng, có quai xách sẵn.</p>
+        <div class="pk-khay" role="group" aria-label="Chọn khay Hộp Đỏ"><button type="button" data-khay="6" aria-pressed="true">Khay 6 hũ</button><button type="button" data-khay="10" aria-pressed="false">Khay 10 hũ</button></div>
+        <div class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng Hộp Đỏ"><button class="btn btn-gold pk-them" type="button">Chọn mẫu này</button></div>
+      </div>
+    </article>
+    <article class="pk-the" id="hop-xanh" data-ten="Hộp Xanh" data-gia="15000" data-dv="hộp" data-anh="pk-hop-xanh-1.jpg~90|pk-hop-xanh-2.jpg~90">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Hộp Xanh"><img src="pk-hop-xanh-1.jpg" alt="Hộp Xanh Lanest, mặt trước" style="object-position:50% 90%" loading="lazy"><span class="pk-nhan">Giá mềm</span></button>
+      <div class="pk-nho"></div>
+      <div class="pk-than">
+        <h3>Hộp Xanh</h3>
+        <p class="pk-gia">15.000đ<small>/hộp</small></p>
+        <p>Nền trắng vẽ lá, nẹp xanh ngọc, dáng ngang gọn tay, quai ruy băng.</p>
+        <div class="pk-khay" role="group" aria-label="Chọn khay Hộp Xanh"><button type="button" data-khay="6" aria-pressed="true">Khay 6 hũ</button><button type="button" data-khay="10" aria-pressed="false">Khay 10 hũ</button></div>
+        <div class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng Hộp Xanh"><button class="btn btn-gold pk-them" type="button">Chọn mẫu này</button></div>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section id="hop-6-hu"><div class="wrap">
+  <div class="center">
+    <h2>Hộp 6 hũ giá nhẹ</h2>
+    <p class="lead">Gọn, có quai xách, hợp quà tặng số lượng nhiều và quà cho bé.</p>
+  </div>
+  <div class="pk-luoi">
+    <article class="pk-the" id="hop-mini" data-ten="Hộp Mini 6 Hũ" data-gia="6000" data-dv="hộp" data-anh="pk-hop-mini-1.jpg~50|pk-hop-mini-2.jpg~50">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Hộp Mini 6 Hũ"><img src="pk-hop-mini-1.jpg" alt="Hộp Mini 6 Hũ Lanest, mặt trước, không gian Tết" style="object-position:50% 50%" loading="lazy"><span class="pk-nhan">Đựng 6 hũ 70ml</span></button>
+      <div class="pk-nho"></div>
+      <div class="pk-than">
+        <h3>Hộp Mini 6 Hũ</h3>
+        <p class="pk-gia">6.000đ<small>/hộp</small></p>
+        <p>Xanh ngọc, hoa sen và chim yến, hai tầng hũ, quai dây vàng.</p>
+        
+        <div class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng Hộp Mini 6 Hũ"><button class="btn btn-gold pk-them" type="button">Chọn mẫu này</button></div>
+      </div>
+    </article>
+    <article class="pk-the" id="hop-be-hong" data-ten="Hộp Trẻ Em Hồng" data-gia="6000" data-dv="hộp" data-anh="pk-hop-be-hong-1.jpg~100">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Hộp Trẻ Em Hồng"><img src="pk-hop-be-hong-1.jpg" alt="Hộp Trẻ Em Hồng Lanest, mặt trước" style="object-position:50% 100%" loading="lazy"><span class="pk-nhan">Đựng 6 hũ 70ml</span></button>
+      <div class="pk-nho"></div>
+      <div class="pk-than">
+        <h3>Hộp Trẻ Em Hồng</h3>
+        <p class="pk-gia">6.000đ<small>/hộp</small></p>
+        <p>Vỏ hồng cầu vồng, dành cho dòng yến trẻ em vị dâu.</p>
+        
+        <div class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng Hộp Trẻ Em Hồng"><button class="btn btn-gold pk-them" type="button">Chọn mẫu này</button></div>
+      </div>
+    </article>
+    <article class="pk-the" id="hop-be-xanh" data-ten="Hộp Trẻ Em Xanh" data-gia="6000" data-dv="hộp" data-anh="pk-hop-be-xanh-1.jpg~100">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Hộp Trẻ Em Xanh"><img src="pk-hop-be-xanh-1.jpg" alt="Hộp Trẻ Em Xanh Lanest, mặt trước" style="object-position:50% 100%" loading="lazy"><span class="pk-nhan">Đựng 6 hũ 70ml</span></button>
+      <div class="pk-nho"></div>
+      <div class="pk-than">
+        <h3>Hộp Trẻ Em Xanh</h3>
+        <p class="pk-gia">6.000đ<small>/hộp</small></p>
+        <p>Vỏ xanh bầy thú ngộ nghĩnh, dành cho dòng yến trẻ em.</p>
+        
+        <div class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng Hộp Trẻ Em Xanh"><button class="btn btn-gold pk-them" type="button">Chọn mẫu này</button></div>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section id="hop-1-hu" style="padding-top:0"><div class="wrap">
+  <div class="center">
+    <h2>Hộp 1 hũ, mỗi vị một màu</h2>
+    <p class="lead">Vỏ hộp cho từng hũ yến 70ml, in đúng tên vị. 13 vị đồng giá.</p>
+    <p class="pk-gia-chung">1.500đ<small>/hộp</small></p>
+  </div>
+  <div class="pk-luoi-vi">
+    <article class="pk-vi" data-ten="Hộp 1 hũ Đường Phèn" data-gia="1500" data-dv="hộp">
+      <img src="pk-hop-1-hu-13.jpg" alt="Hộp 1 hũ vị Đường Phèn bên cạnh hũ yến Lanest 70ml" loading="lazy">
+      <div><b>Đường Phèn</b><span class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng hộp Đường Phèn"><button class="pk-them" type="button">Chọn</button></span></div>
+    </article>
+    <article class="pk-vi" data-ten="Hộp 1 hũ Đông Trùng Hạ Thảo" data-gia="1500" data-dv="hộp">
+      <img src="pk-hop-1-hu-11.jpg" alt="Hộp 1 hũ vị Đông Trùng Hạ Thảo bên cạnh hũ yến Lanest 70ml" loading="lazy">
+      <div><b>Đông Trùng Hạ Thảo</b><span class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng hộp Đông Trùng Hạ Thảo"><button class="pk-them" type="button">Chọn</button></span></div>
+    </article>
+    <article class="pk-vi" data-ten="Hộp 1 hũ Nhân Sâm" data-gia="1500" data-dv="hộp">
+      <img src="pk-hop-1-hu-12.jpg" alt="Hộp 1 hũ vị Nhân Sâm bên cạnh hũ yến Lanest 70ml" loading="lazy">
+      <div><b>Nhân Sâm</b><span class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng hộp Nhân Sâm"><button class="pk-them" type="button">Chọn</button></span></div>
+    </article>
+    <article class="pk-vi" data-ten="Hộp 1 hũ Hạt Sen" data-gia="1500" data-dv="hộp">
+      <img src="pk-hop-1-hu-2.jpg" alt="Hộp 1 hũ vị Hạt Sen bên cạnh hũ yến Lanest 70ml" loading="lazy">
+      <div><b>Hạt Sen</b><span class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng hộp Hạt Sen"><button class="pk-them" type="button">Chọn</button></span></div>
+    </article>
+    <article class="pk-vi" data-ten="Hộp 1 hũ Tứ Vị" data-gia="1500" data-dv="hộp">
+      <img src="pk-hop-1-hu-10.jpg" alt="Hộp 1 hũ vị Tứ Vị bên cạnh hũ yến Lanest 70ml" loading="lazy">
+      <div><b>Tứ Vị</b><span class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng hộp Tứ Vị"><button class="pk-them" type="button">Chọn</button></span></div>
+    </article>
+    <article class="pk-vi" data-ten="Hộp 1 hũ Táo Đỏ" data-gia="1500" data-dv="hộp">
+      <img src="pk-hop-1-hu-3.jpg" alt="Hộp 1 hũ vị Táo Đỏ bên cạnh hũ yến Lanest 70ml" loading="lazy">
+      <div><b>Táo Đỏ</b><span class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng hộp Táo Đỏ"><button class="pk-them" type="button">Chọn</button></span></div>
+    </article>
+    <article class="pk-vi" data-ten="Hộp 1 hũ Long Nhãn" data-gia="1500" data-dv="hộp">
+      <img src="pk-hop-1-hu-4.jpg" alt="Hộp 1 hũ vị Long Nhãn bên cạnh hũ yến Lanest 70ml" loading="lazy">
+      <div><b>Long Nhãn</b><span class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng hộp Long Nhãn"><button class="pk-them" type="button">Chọn</button></span></div>
+    </article>
+    <article class="pk-vi" data-ten="Hộp 1 hũ Saffron" data-gia="1500" data-dv="hộp">
+      <img src="pk-hop-1-hu-8.jpg" alt="Hộp 1 hũ vị Saffron bên cạnh hũ yến Lanest 70ml" loading="lazy">
+      <div><b>Saffron</b><span class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng hộp Saffron"><button class="pk-them" type="button">Chọn</button></span></div>
+    </article>
+    <article class="pk-vi" data-ten="Hộp 1 hũ Hạt Chia" data-gia="1500" data-dv="hộp">
+      <img src="pk-hop-1-hu-1.jpg" alt="Hộp 1 hũ vị Hạt Chia bên cạnh hũ yến Lanest 70ml" loading="lazy">
+      <div><b>Hạt Chia</b><span class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng hộp Hạt Chia"><button class="pk-them" type="button">Chọn</button></span></div>
+    </article>
+    <article class="pk-vi" data-ten="Hộp 1 hũ Đông Trùng Ăn Kiêng" data-gia="1500" data-dv="hộp">
+      <img src="pk-hop-1-hu-6.jpg" alt="Hộp 1 hũ vị Đông Trùng Ăn Kiêng bên cạnh hũ yến Lanest 70ml" loading="lazy">
+      <div><b>Đông Trùng Ăn Kiêng</b><span class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng hộp Đông Trùng Ăn Kiêng"><button class="pk-them" type="button">Chọn</button></span></div>
+    </article>
+    <article class="pk-vi" data-ten="Hộp 1 hũ Đường Ăn Kiêng" data-gia="1500" data-dv="hộp">
+      <img src="pk-hop-1-hu-7.jpg" alt="Hộp 1 hũ vị Đường Ăn Kiêng bên cạnh hũ yến Lanest 70ml" loading="lazy">
+      <div><b>Đường Ăn Kiêng</b><span class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng hộp Đường Ăn Kiêng"><button class="pk-them" type="button">Chọn</button></span></div>
+    </article>
+    <article class="pk-vi" data-ten="Hộp 1 hũ Trẻ Em" data-gia="1500" data-dv="hộp">
+      <img src="pk-hop-1-hu-5.jpg" alt="Hộp 1 hũ vị Trẻ Em bên cạnh hũ yến Lanest 70ml" loading="lazy">
+      <div><b>Trẻ Em</b><span class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng hộp Trẻ Em"><button class="pk-them" type="button">Chọn</button></span></div>
+    </article>
+    <article class="pk-vi" data-ten="Hộp 1 hũ Trẻ Em Vị Dâu" data-gia="1500" data-dv="hộp">
+      <img src="pk-hop-1-hu-9.jpg" alt="Hộp 1 hũ vị Trẻ Em Vị Dâu bên cạnh hũ yến Lanest 70ml" loading="lazy">
+      <div><b>Trẻ Em Vị Dâu</b><span class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng hộp Trẻ Em Vị Dâu"><button class="pk-them" type="button">Chọn</button></span></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="pk-do" id="tui"><div class="wrap">
+  <div class="center">
+    <h2>Túi xách đỏ</h2>
+    <p class="lead">Xách tay đi biếu cho trọn bộ, đồng bộ màu với hộp quà.</p>
+  </div>
+  <div class="pk-luoi hai">
+    <article class="pk-the" id="tui-do" data-ten="Túi Đỏ Hoa Sen" data-gia="8000" data-dv="túi" data-anh="pk-tui-do-1.jpg~88|pk-tui-do-2.jpg~88">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Túi Đỏ Hoa Sen"><img src="pk-tui-do-1.jpg" alt="Túi Đỏ Hoa Sen Lanest, mặt trước" style="object-position:50% 88%" loading="lazy"><span class="pk-nhan">Đi cùng Hộp Đỏ</span></button>
+      <div class="pk-nho"></div>
+      <div class="pk-than">
+        <h3>Túi Đỏ Hoa Sen</h3>
+        <p class="pk-gia">8.000đ<small>/túi</small></p>
+        <p>Đỏ tươi, sen ép vàng, quai dây vàng.</p>
+        
+        <div class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng Túi Đỏ Hoa Sen"><button class="btn btn-gold pk-them" type="button">Chọn mẫu này</button></div>
+      </div>
+    </article>
+    <article class="pk-the" id="tui-phu-quy" data-ten="Túi Đỏ Phú Quý" data-gia="8000" data-dv="túi" data-anh="pk-tui-phu-quy-1.jpg~100">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Túi Đỏ Phú Quý"><img src="pk-tui-phu-quy-1.jpg" alt="Túi Đỏ Phú Quý Lanest, mặt trước" style="object-position:50% 100%" loading="lazy"><span class="pk-nhan">Đi cùng Hộp Phú Quý</span></button>
+      <div class="pk-nho"></div>
+      <div class="pk-than">
+        <h3>Túi Đỏ Phú Quý</h3>
+        <p class="pk-gia">8.000đ<small>/túi</small></p>
+        <p>Đỏ đậm viền vàng, núi sóng đồng bộ với Hộp Đỏ Phú Quý.</p>
+        
+        <div class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng Túi Đỏ Phú Quý"><button class="btn btn-gold pk-them" type="button">Chọn mẫu này</button></div>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section class="pk-do pk-dam" id="gio-tet"><div class="wrap">
+  <div class="center">
+    <h2>Giỏ quà Tết</h2>
+    <p class="lead">Yến hũ trang trí cùng hoa, quạt giấy, bánh kẹo. Anh chị bấm mẫu mình thích, nhân viên Lanest báo giá.</p>
+  </div>
+  <div class="pk-luoi-gio">
+    <article class="pk-gio" data-ten="Giỏ quà: Khay gỗ Tết Đoàn Viên" data-gia="0" data-dv="giỏ" data-anh="pk-gio-1.jpg~50">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Khay gỗ Tết Đoàn Viên"><img src="pk-gio-1.jpg" alt="Khay gỗ Tết Đoàn Viên, bên trong có yến hũ Lanest" loading="lazy"></button>
+      <div><b>Khay gỗ Tết Đoàn Viên</b><button class="pk-them" type="button">Hỏi giá mẫu này</button></div>
+    </article>
+    <article class="pk-gio" data-ten="Giỏ quà: Hộp nhung tròn chữ Tết" data-gia="0" data-dv="giỏ" data-anh="pk-gio-2.jpg~50">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Hộp nhung tròn chữ Tết"><img src="pk-gio-2.jpg" alt="Hộp nhung tròn chữ Tết, bên trong có yến hũ Lanest" loading="lazy"></button>
+      <div><b>Hộp nhung tròn chữ Tết</b><button class="pk-them" type="button">Hỏi giá mẫu này</button></div>
+    </article>
+    <article class="pk-gio" data-ten="Giỏ quà: Giỏ voan đỏ quạt đỏ" data-gia="0" data-dv="giỏ" data-anh="pk-gio-3.jpg~50">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Giỏ voan đỏ quạt đỏ"><img src="pk-gio-3.jpg" alt="Giỏ voan đỏ quạt đỏ, bên trong có yến hũ Lanest" loading="lazy"></button>
+      <div><b>Giỏ voan đỏ quạt đỏ</b><button class="pk-them" type="button">Hỏi giá mẫu này</button></div>
+    </article>
+    <article class="pk-gio" data-ten="Giỏ quà: Hộp Xuân đỏ kèm bánh" data-gia="0" data-dv="giỏ" data-anh="pk-gio-4.jpg~50">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Hộp Xuân đỏ kèm bánh"><img src="pk-gio-4.jpg" alt="Hộp Xuân đỏ kèm bánh, bên trong có yến hũ Lanest" loading="lazy"></button>
+      <div><b>Hộp Xuân đỏ kèm bánh</b><button class="pk-them" type="button">Hỏi giá mẫu này</button></div>
+    </article>
+    <article class="pk-gio" data-ten="Giỏ quà: Giỏ đỏ hoa mai kèm bánh" data-gia="0" data-dv="giỏ" data-anh="pk-gio-5.jpg~50">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Giỏ đỏ hoa mai kèm bánh"><img src="pk-gio-5.jpg" alt="Giỏ đỏ hoa mai kèm bánh, bên trong có yến hũ Lanest" loading="lazy"></button>
+      <div><b>Giỏ đỏ hoa mai kèm bánh</b><button class="pk-them" type="button">Hỏi giá mẫu này</button></div>
+    </article>
+    <article class="pk-gio" data-ten="Giỏ quà: Giỏ xanh hoa mai kèm bánh" data-gia="0" data-dv="giỏ" data-anh="pk-gio-6.jpg~50">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Giỏ xanh hoa mai kèm bánh"><img src="pk-gio-6.jpg" alt="Giỏ xanh hoa mai kèm bánh, bên trong có yến hũ Lanest" loading="lazy"></button>
+      <div><b>Giỏ xanh hoa mai kèm bánh</b><button class="pk-them" type="button">Hỏi giá mẫu này</button></div>
+    </article>
+    <article class="pk-gio" data-ten="Giỏ quà: Hộp Xuân vàng kèm bánh" data-gia="0" data-dv="giỏ" data-anh="pk-gio-7.jpg~50">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Hộp Xuân vàng kèm bánh"><img src="pk-gio-7.jpg" alt="Hộp Xuân vàng kèm bánh, bên trong có yến hũ Lanest" loading="lazy"></button>
+      <div><b>Hộp Xuân vàng kèm bánh</b><button class="pk-them" type="button">Hỏi giá mẫu này</button></div>
+    </article>
+    <article class="pk-gio" data-ten="Giỏ quà: Giỏ voan xanh ngọc" data-gia="0" data-dv="giỏ" data-anh="pk-gio-8.jpg~50">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Giỏ voan xanh ngọc"><img src="pk-gio-8.jpg" alt="Giỏ voan xanh ngọc, bên trong có yến hũ Lanest" loading="lazy"></button>
+      <div><b>Giỏ voan xanh ngọc</b><button class="pk-them" type="button">Hỏi giá mẫu này</button></div>
+    </article>
+  </div>
+</div></section>
+
+<section id="bang-gia"><div class="wrap" style="max-width:760px">
+  <div class="center">
+    <h2>Bảng giá phụ kiện</h2>
+    <p class="lead">Giá phụ kiện, chưa gồm yến hũ. Phí gửi hàng nhân viên báo khi chốt đơn.</p>
+  </div>
+  <table class="pk-bang">
+    <thead><tr><th>Mẫu</th><th>Đựng</th><th>Giá</th></tr></thead>
+    <tbody>
+      <tr><td><a href="#hop-cao-cap">Hộp Cao Cấp</a></td><td>6 hoặc 10 hũ</td><td>50.000đ<small>/hộp</small></td></tr>
+      <tr><td><a href="#hop-kem">Set Hộp Kem</a></td><td>6 hoặc 10 hũ</td><td>25.000đ<small>/bộ</small></td></tr>
+      <tr><td><a href="#hop-phu-quy">Hộp Đỏ Phú Quý</a></td><td>6 hoặc 10 hũ</td><td>24.000đ<small>/hộp</small></td></tr>
+      <tr><td><a href="#hop-do">Hộp Đỏ</a></td><td>6 hoặc 10 hũ</td><td>20.000đ<small>/hộp</small></td></tr>
+      <tr><td><a href="#hop-xanh">Hộp Xanh</a></td><td>6 hoặc 10 hũ</td><td>15.000đ<small>/hộp</small></td></tr>
+      <tr><td><a href="#hop-mini">Hộp Mini 6 Hũ</a></td><td>6 hũ</td><td>6.000đ<small>/hộp</small></td></tr>
+      <tr><td><a href="#hop-be-hong">Hộp Trẻ Em Hồng</a></td><td>6 hũ</td><td>6.000đ<small>/hộp</small></td></tr>
+      <tr><td><a href="#hop-be-xanh">Hộp Trẻ Em Xanh</a></td><td>6 hũ</td><td>6.000đ<small>/hộp</small></td></tr>
+      <tr><td><a href="#hop-1-hu">Hộp 1 hũ</a></td><td>1 hũ, 13 vị</td><td>1.500đ<small>/hộp</small></td></tr>
+      <tr><td><a href="#tui-do">Túi Đỏ Hoa Sen</a></td><td>Túi xách</td><td>8.000đ<small>/túi</small></td></tr>
+      <tr><td><a href="#tui-phu-quy">Túi Đỏ Phú Quý</a></td><td>Túi xách</td><td>8.000đ<small>/túi</small></td></tr>
+      <tr><td><a href="#gio-tet">Giỏ quà Tết</a></td><td>Theo mẫu</td><td>Liên hệ</td></tr>
+    </tbody>
+  </table>
+  <p class="note center">Chưa có yến để đựng? Xem <a href="dat-yen-hu.html">yến hũ 7g</a> hoặc <a href="yen-tinh-che-yen-tho.html">yến tinh chế và yến thô</a>.</p>
+</div></section>
+
+<section id="dang-ky" class="band"><div class="wrap">
+  <div class="center">
+    <h2>Gửi mẫu anh chị đã chọn</h2>
+    <p class="lead">Nhân viên Lanest gọi lại trong ngày làm việc (8:00–17:30, Thứ 2 đến Thứ 7) để xác nhận mẫu, số lượng và phí gửi.</p>
+  </div>
+  <div class="form-box" style="color:var(--ink)">
+    <form onsubmit="return guiForm(this)">
+      <div class="pk-gio-hang"><ul></ul><p class="trong">Anh chị chưa chọn mẫu nào. Bấm "Chọn mẫu này" ở phía trên, hoặc ghi thẳng vào ô ghi chú.</p><div class="tong" hidden><span>Tạm tính phụ kiện</span><b></b></div></div>
+      <textarea name="chon_mua" data-nhan="Đã chọn" hidden></textarea>
+      <label for="f-ten">Họ tên <span class="req">*</span></label>
+      <input id="f-ten" name="ho_ten" data-nhan="Họ tên" required autocomplete="name">
+      <label for="f-sdt">Số điện thoại <span class="req">*</span></label>
+      <input id="f-sdt" name="so_dien_thoai" data-nhan="SĐT" type="tel" required pattern="[0-9 .+]{9,15}" autocomplete="tel">
+      <label for="f-tinh">Tỉnh / thành nhận hàng</label>
+      <input id="f-tinh" name="tinh" data-nhan="Tỉnh">
+      <label for="f-ghi">Ghi chú</label>
+      <textarea id="f-ghi" name="ghi_chu" data-nhan="Ghi chú" placeholder="Ví dụ: cần trước 20 Tết, đặt kèm yến đường phèn"></textarea>
+      <button class="btn btn-gold" type="submit">Gửi cho Lanest</button>
+      <p class="nho">Lanest chỉ dùng số này để xác nhận đơn và tư vấn.</p>
+    </form>
+    <div class="ket-qua">
+      <h3>Lanest đã nhận thông tin</h3>
+      <p class="da-gui">Nhân viên chăm sóc khách hàng sẽ gọi lại cho anh chị trong ngày làm việc.</p>
+      <p class="chua-gui">Anh chị gọi hoặc nhắn fanpage kèm thông tin dưới đây giúp Lanest nhé.</p>
+      <pre></pre>
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn btn-gold" href="tel:02586278627">Gọi 025.8627.8627</a>
+        <a class="btn btn-line" href="https://m.me/yensaolanest79" target="_blank" rel="noopener">Nhắn fanpage</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p><b>Công ty TNHH Yến Sào Lanest</b> · MST 4201991164</p>
+  <p>Kios 2 N3A, KĐT Căn Cứ Cam Ranh, P. Bắc Cam Ranh, Khánh Hòa</p>
+  <p>Hotline 025.8627.8627 · Yensaolanest79@gmail.com</p>
+  <p class="canh-bao">Một số ảnh dùng phông nền minh họa. Yến sào là thực phẩm, không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.</p>
+</div></footer>
+
+<nav class="dock">
+  <a class="btn btn-line" href="tel:02586278627">Gọi</a>
+  <a class="btn btn-gold" href="#dang-ky" id="dock-gui">Gửi yêu cầu</a>
+</nav>
+
+<div class="pk-xem" role="dialog" aria-modal="true" aria-label="Xem ảnh lớn"><img alt=""><button class="dong" aria-label="Đóng">×</button><button class="lui" aria-label="Ảnh trước">‹</button><button class="toi" aria-label="Ảnh sau">›</button><p></p></div>
+
+<script>
+(function () {
+  function tien(n) { return n.toLocaleString('vi-VN') + 'đ'; }
+  function moi(the, chu) { var e = document.createElement(the); if (chu) e.textContent = chu; return e; }
+
+  // 1. Bo anh tung mau + khung xem lon
+  var xem = document.querySelector('.pk-xem'), to = xem.querySelector('img'), chu = xem.querySelector('p'), bo = [], vt = 0, ten = '', veLai = null;
+  function hien() {
+    to.src = bo[vt][0]; to.alt = ten; chu.textContent = ten + (bo.length > 1 ? ' · ' + (vt + 1) + '/' + bo.length : '');
+    xem.querySelector('.lui').hidden = xem.querySelector('.toi').hidden = bo.length < 2;
+  }
+  function dong() { xem.classList.remove('mo'); if (veLai) veLai.focus(); }
+  document.querySelectorAll('[data-anh]').forEach(function (sp) {
+    var anh = sp.dataset.anh.split('|').map(function (x) { return x.split('~'); });
+    var khung = sp.querySelector('.pk-anh'), lon = khung.querySelector('img'), dai = sp.querySelector('.pk-nho'), dang = 0;
+    function chon(i) {
+      dang = i; lon.src = anh[i][0]; lon.style.objectPosition = '50% ' + anh[i][1] + '%';
+      if (dai) dai.querySelectorAll('button').forEach(function (b, k) { b.setAttribute('aria-pressed', k === i); });
+    }
+    if (dai && anh.length > 1) anh.forEach(function (a, i) {
+      var b = moi('button'), im = moi('img'); b.type = 'button'; b.setAttribute('aria-label', 'Ảnh ' + (i + 1)); b.setAttribute('aria-pressed', i === 0);
+      im.src = a[0]; im.alt = ''; im.loading = 'lazy'; im.style.objectPosition = '50% ' + a[1] + '%'; b.appendChild(im);
+      b.addEventListener('click', function () { chon(i); }); dai.appendChild(b);
+    });
+    khung.addEventListener('click', function () { bo = anh; vt = dang; ten = sp.dataset.ten; veLai = khung; hien(); xem.classList.add('mo'); xem.querySelector('.dong').focus(); });
+    sp.querySelectorAll('[data-khay]').forEach(function (k) {
+      k.addEventListener('click', function () {
+        sp.querySelectorAll('[data-khay]').forEach(function (x) { x.setAttribute('aria-pressed', x === k); });
+        if (sp.id === 'hop-cao-cap') chon(k.dataset.khay === '10' ? 0 : 1); // chi mau nay co anh rieng cho tung khay
+      });
+    });
+  });
+  xem.querySelector('.dong').addEventListener('click', dong);
+  xem.querySelector('.lui').addEventListener('click', function () { vt = (vt - 1 + bo.length) % bo.length; hien(); });
+  xem.querySelector('.toi').addEventListener('click', function () { vt = (vt + 1) % bo.length; hien(); });
+  xem.addEventListener('click', function (e) { if (e.target === xem) dong(); });
+  document.addEventListener('keydown', function (e) {
+    if (!xem.classList.contains('mo')) return;
+    if (e.key === 'Escape') dong();
+    if (bo.length > 1 && e.key === 'ArrowLeft') xem.querySelector('.lui').click();
+    if (bo.length > 1 && e.key === 'ArrowRight') xem.querySelector('.toi').click();
+  });
+
+  // 2. Chon mau -> danh sach trong form
+  var hang = [], khoi = document.querySelector('.pk-gio-hang'), ds = khoi.querySelector('ul');
+  function so(o) { return Math.max(1, parseInt(o.value, 10) || 1); }
+  function tinh() {
+    var tong = 0, hoi = false;
+    hang.forEach(function (h) { tong += h.gia * h.sl; if (!h.gia) hoi = true; if (h.o) h.o.textContent = h.gia ? tien(h.gia * h.sl) : 'Liên hệ'; });
+    var co = hang.length > 0, chuTong = tien(tong) + (hoi ? ' + giỏ quà' : '');
+    khoi.querySelector('.trong').hidden = co; khoi.querySelector('.tong').hidden = !co; khoi.querySelector('.tong b').textContent = chuTong;
+    document.body.classList.toggle('co-hang', co);
+    document.querySelector('.top-chon').textContent = 'Đã chọn ' + hang.length + ' mẫu · ' + tien(tong);
+    document.getElementById('dock-gui').textContent = co ? 'Gửi ' + hang.length + ' mẫu · ' + tien(tong) : 'Gửi yêu cầu';
+    document.querySelector('[name=chon_mua]').value = co ? hang.map(function (h) {
+      return h.ten + ' x ' + h.sl + ' ' + h.dv + (h.gia ? ' = ' + tien(h.gia * h.sl) : ' (hỏi giá)');
+    }).join('; ') + '. Tạm tính: ' + chuTong : '';
+  }
+  function ve() {
+    ds.innerHTML = '';
+    hang.forEach(function (h) {
+      var li = moi('li'), o = moi('input'), x = moi('button', '×');
+      o.type = 'number'; o.min = 1; o.value = h.sl; o.setAttribute('aria-label', 'Số lượng ' + h.ten);
+      o.addEventListener('input', function () { h.sl = so(o); tinh(); });
+      x.type = 'button'; x.setAttribute('aria-label', 'Bỏ ' + h.ten); x.addEventListener('click', function () { hang.splice(hang.indexOf(h), 1); ve(); });
+      h.o = moi('span'); h.o.className = 'tien';
+      li.appendChild(moi('span', h.ten)); li.appendChild(o); li.appendChild(h.o); li.appendChild(x); ds.appendChild(li);
+    });
+    tinh();
+  }
+  document.querySelectorAll('.pk-them').forEach(function (b) {
+    var cu = b.textContent, hen;
+    b.addEventListener('click', function () {
+      var sp = b.closest('[data-ten]'), k = sp.querySelector('[data-khay][aria-pressed=true]'), o = sp.querySelector('.pk-mua input');
+      var t = sp.dataset.ten + (k ? ' (khay ' + k.dataset.khay + ' hũ)' : ''), sl = o ? so(o) : 1;
+      var co = hang.filter(function (h) { return h.ten === t; })[0];
+      if (co) co.sl += sl; else hang.push({ ten: t, gia: +sp.dataset.gia, dv: sp.dataset.dv, sl: sl });
+      ve(); b.textContent = 'Đã chọn ✓'; clearTimeout(hen); hen = setTimeout(function () { b.textContent = cu; }, 1500);
+    });
+  });
+  tinh();
+})();
+</script>
+<script src="landing-form.js"></script>
+<script src="landing-hieu-ung.js"></script>
+<script>window.__lanestNoel = 1; /* trang Tet: tat trang tri Noel cua chat-lanest.js */</script>
+<script src="chat-lanest.js" defer></script>
+</body>
+</html>
