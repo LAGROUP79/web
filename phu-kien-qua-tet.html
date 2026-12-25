@@ -68,8 +68,11 @@ html{scroll-padding-top:124px}
 .pk-do .pk-the{border-color:rgba(242,204,122,.5)}
 .pk-anh{position:relative;display:block;width:100%;padding:0;border:0;background:#7C0A11;cursor:zoom-in;font:inherit}
 .pk-the .pk-anh img{width:100%;aspect-ratio:1;object-fit:cover}
-@media(min-width:980px){.nam .pk-the:nth-child(-n+2) .pk-anh img,.hai .pk-anh img{aspect-ratio:5/4}}
+@media(min-width:980px){.hai .pk-anh img{aspect-ratio:5/4}}
 .pk-nhan{position:absolute;left:14px;top:14px;background:#F2CC7A;color:#5A0A0E;font-size:12px;font-weight:700;border-radius:999px;padding:4px 12px}
+.pk-the .pk-kem{position:absolute;right:12px;bottom:10px;width:22%;max-width:118px;border:2px solid #F2CC7A;border-radius:14px;overflow:hidden;background:#F2CC7A;box-shadow:0 10px 24px rgba(40,3,5,.5)}
+.pk-the .pk-kem img{aspect-ratio:1;object-position:50% 78%}
+.pk-kem b{display:block;padding:3px 2px 4px;font-size:12px;line-height:1.25;color:#5A0A0E;text-align:center}
 .pk-nho{display:flex;gap:7px;padding:12px 18px 0}
 .pk-nho:empty{display:none}
 .pk-nho button{width:50px;height:50px;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;cursor:pointer;background:none;opacity:.7}
@@ -179,19 +182,19 @@ html{scroll-padding-top:124px}
 <section class="pk-do" id="hop-qua"><div class="wrap">
   <div class="center">
     <h2>Hộp quà, chọn khay 6 hoặc 10 hũ</h2>
-    <p class="lead">Năm mẫu, mẫu nào cũng có đủ hai loại khay. Giá là giá hộp, chưa gồm yến hũ.</p>
+    <p class="lead">Năm mẫu, mẫu nào cũng có đủ hai loại khay. Giá chưa gồm yến hũ.</p>
   </div>
   <div class="pk-luoi nam">
-    <article class="pk-the" id="hop-cao-cap" data-ten="Hộp Cao Cấp" data-gia="50000" data-dv="hộp" data-anh="pk-hop-cao-cap-1.jpg~78|pk-hop-cao-cap-2.jpg~78">
-      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Hộp Cao Cấp"><img src="pk-hop-cao-cap-1.jpg" alt="Hộp Cao Cấp Lanest, khay 10 hũ" style="object-position:50% 78%" loading="lazy"><span class="pk-nhan">Sang nhất</span></button>
+    <article class="pk-the" id="hop-cao-cap" data-ten="Bộ Hộp Quà Cao Cấp – Cát Tường" data-gia="50000" data-dv="bộ" data-anh="pk-hop-cao-cap-1.jpg~100|pk-hop-cao-cap-2.jpg~100|pk-hop-cao-cap-3.jpg~78">
+      <button class="pk-anh" type="button" aria-label="Xem ảnh lớn Bộ Hộp Quà Cao Cấp – Cát Tường"><img src="pk-hop-cao-cap-1.jpg" alt="Bộ Hộp Quà Cao Cấp – Cát Tường Lanest, khay 10 hũ" style="object-position:50% 100%" loading="lazy"><span class="pk-nhan">Sang nhất</span><span class="pk-kem"><img src="pk-tui-do-1.jpg" alt=""><b>Kèm túi đỏ</b></span></button>
       <div class="pk-nho"></div>
       <div class="pk-than">
-        <h3>Hộp Cao Cấp</h3>
-        <p class="pk-gia">50.000đ<small>/hộp</small></p>
-        <p>Hộp cứng đỏ mở nắp, lòng vàng ánh kim, mỗi hũ nằm gọn trong một ô.</p>
+        <h3>Bộ Hộp Quà Cao Cấp – Cát Tường</h3>
+        <p class="pk-gia">50.000đ<small>/bộ</small></p>
+        <p>Trọn bộ gồm hộp và túi đỏ hoa sen. Hộp cứng mở nắp, lòng vàng ánh kim, mỗi hũ nằm gọn trong một ô.</p>
         
-        <div class="pk-khay" role="group" aria-label="Chọn khay Hộp Cao Cấp"><button type="button" data-khay="6" aria-pressed="false">Khay 6 hũ</button><button type="button" data-khay="10" aria-pressed="true">Khay 10 hũ</button></div>
-        <div class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng Hộp Cao Cấp"><button class="btn btn-gold pk-them" type="button">Chọn mẫu này</button></div>
+        <div class="pk-khay" role="group" aria-label="Chọn khay Bộ Hộp Quà Cao Cấp – Cát Tường"><button type="button" data-khay="6" aria-pressed="false">Khay 6 hũ</button><button type="button" data-khay="10" aria-pressed="true">Khay 10 hũ</button></div>
+        <div class="pk-mua"><input type="number" min="1" value="1" inputmode="numeric" aria-label="Số lượng Bộ Hộp Quà Cao Cấp – Cát Tường"><button class="btn btn-gold pk-them" type="button">Chọn mẫu này</button></div>
       </div>
     </article>
     <article class="pk-the" id="hop-kem" data-ten="Set Hộp Kem" data-gia="25000" data-dv="bộ" data-anh="pk-hop-kem-1.jpg~85|pk-hop-kem-2.jpg~85">
@@ -434,7 +437,7 @@ html{scroll-padding-top:124px}
   <table class="pk-bang">
     <thead><tr><th>Mẫu</th><th>Đựng</th><th>Giá</th></tr></thead>
     <tbody>
-      <tr><td><a href="#hop-cao-cap">Hộp Cao Cấp</a></td><td>6 hoặc 10 hũ</td><td>50.000đ<small>/hộp</small></td></tr>
+      <tr><td><a href="#hop-cao-cap">Bộ Hộp Quà Cao Cấp – Cát Tường</a></td><td>6 hoặc 10 hũ, kèm túi</td><td>50.000đ<small>/bộ</small></td></tr>
       <tr><td><a href="#hop-kem">Set Hộp Kem</a></td><td>6 hoặc 10 hũ</td><td>25.000đ<small>/bộ</small></td></tr>
       <tr><td><a href="#hop-phu-quy">Hộp Đỏ Phú Quý</a></td><td>6 hoặc 10 hũ</td><td>24.000đ<small>/hộp</small></td></tr>
       <tr><td><a href="#hop-do">Hộp Đỏ</a></td><td>6 hoặc 10 hũ</td><td>20.000đ<small>/hộp</small></td></tr>
@@ -512,7 +515,7 @@ html{scroll-padding-top:124px}
   function dong() { xem.classList.remove('mo'); if (veLai) veLai.focus(); }
   document.querySelectorAll('[data-anh]').forEach(function (sp) {
     var anh = sp.dataset.anh.split('|').map(function (x) { return x.split('~'); });
-    var khung = sp.querySelector('.pk-anh'), lon = khung.querySelector('img'), dai = sp.querySelector('.pk-nho'), dang = 0;
+    var khung = sp.querySelector('.pk-anh'), lon = khung.querySelector(':scope > img'), dai = sp.querySelector('.pk-nho'), dang = 0;
     function chon(i) {
       dang = i; lon.src = anh[i][0]; lon.style.objectPosition = '50% ' + anh[i][1] + '%';
       if (dai) dai.querySelectorAll('button').forEach(function (b, k) { b.setAttribute('aria-pressed', k === i); });
